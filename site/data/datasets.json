@@ -1,0 +1,115 @@
+{
+  "datasets": [
+    {
+      "compartments": [
+        "rhizosphere",
+        "root_endosphere"
+      ],
+      "dataset_id": "D001",
+      "dataset_name": "丛枝菌根真菌（AMF）· 18S rRNA",
+      "marker_region": "18S rRNA",
+      "species_id": "SP002",
+      "target_group": "AMF"
+    },
+    {
+      "compartments": [
+        "root_endosphere"
+      ],
+      "dataset_id": "D002",
+      "dataset_name": "除AMF以外的真菌 · ITS1",
+      "marker_region": "ITS1",
+      "species_id": "SP002",
+      "target_group": "除AMF以外的真菌"
+    },
+    {
+      "compartments": [
+        "root_endosphere"
+      ],
+      "dataset_id": "D003",
+      "dataset_name": "ECM真菌 · ITS1",
+      "marker_region": "ITS1",
+      "species_id": "SP003",
+      "target_group": "ECM真菌"
+    },
+    {
+      "compartments": [
+        "root_endosphere"
+      ],
+      "dataset_id": "D004",
+      "dataset_name": "丛枝菌根真菌（AMF）· 18S rRNA",
+      "marker_region": "18S rRNA",
+      "species_id": "SP001",
+      "target_group": "AMF"
+    },
+    {
+      "compartments": [
+        "root_endosphere"
+      ],
+      "dataset_id": "D005",
+      "dataset_name": "丛枝菌根群落（AMF） · 18s",
+      "marker_region": "18s",
+      "species_id": "SP005",
+      "target_group": "AMF"
+    },
+    {
+      "compartments": [
+        "root_endosphere"
+      ],
+      "dataset_id": "D006",
+      "dataset_name": "非AMF真菌群落 · ITS1",
+      "marker_region": "ITS1",
+      "species_id": "SP005",
+      "target_group": "非AMF真菌"
+    },
+    {
+      "compartments": [
+        "root_endosphere"
+      ],
+      "dataset_id": "D007",
+      "dataset_name": "丛枝菌根群落（AMF） · 18s",
+      "marker_region": "18s",
+      "species_id": "SP006",
+      "target_group": "AMF"
+    },
+    {
+      "compartments": [
+        "root_endosphere"
+      ],
+      "dataset_id": "D008",
+      "dataset_name": "非AMF真菌群落 · ITS1",
+      "marker_region": "ITS1",
+      "species_id": "SP006",
+      "target_group": "非AMF真菌"
+    },
+    {
+      "compartments": [
+        "root_endosphere"
+      ],
+      "dataset_id": "D009",
+      "dataset_name": "真菌群落 · ITS1",
+      "marker_region": "ITS1",
+      "species_id": "SP004",
+      "target_group": "真菌"
+    },
+    {
+      "compartments": [
+        "root_endosphere"
+      ],
+      "dataset_id": "D010",
+      "dataset_name": "丛枝菌根真菌群落（AMF）· 18s",
+      "marker_region": "18s",
+      "species_id": "SP007",
+      "target_group": "AMF"
+    },
+    {
+      "compartments": [
+        "root_endosphere"
+      ],
+      "dataset_id": "D011",
+      "dataset_name": "非AMF真菌群落 · ITS1",
+      "marker_region": "ITS1",
+      "species_id": "SP007",
+      "target_group": "非AMF真菌"
+    }
+  ]
+}

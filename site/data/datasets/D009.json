@@ -1,0 +1,3378 @@
+{
+  "dataset_id": "D009",
+  "groups": {
+    "all": {
+      "class": {
+        "others": 0.001804077351569265,
+        "sample_count": 59,
+        "taxa": [
+          {
+            "abundance": 0.8550515961074178,
+            "taxon": "Agaricomycetes"
+          },
+          {
+            "abundance": 0.04857474460333972,
+            "taxon": "Sordariomycetes"
+          },
+          {
+            "abundance": 0.0391090863898518,
+            "taxon": "Dothideomycetes"
+          },
+          {
+            "abundance": 0.021260882875622427,
+            "taxon": "Pezizomycetes"
+          },
+          {
+            "abundance": 0.017048746954611168,
+            "taxon": "Mortierellomycetes"
+          },
+          {
+            "abundance": 0.007416763643661651,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.003470366379986241,
+            "taxon": "Leotiomycetes"
+          },
+          {
+            "abundance": 0.00332766909289367,
+            "taxon": "Eurotiomycetes"
+          },
+          {
+            "abundance": 0.0016465027431798143,
+            "taxon": "Glomeromycetes"
+          },
+          {
+            "abundance": 0.0012895638578646698,
+            "taxon": "Tremellomycetes"
+          },
+          {
+            "abundance": 0.001060263407656289,
+            "taxon": "Peronosporomycetes"
+          },
+          {
+            "abundance": 0.00020795625082354512,
+            "taxon": "Saccharomycetes"
+          },
+          {
+            "abundance": 0.0001918090088425129,
+            "taxon": "Orbiliomycetes"
+          },
+          {
+            "abundance": 0.00018642055606833916,
+            "taxon": "Rozellomycotina_cls_Incertae_sedis"
+          },
+          {
+            "abundance": 7.739160687877874e-05,
+            "taxon": "Microbotryomycetes"
+          },
+          {
+            "abundance": 3.7035573741440825e-05,
+            "taxon": "Kickxellomycetes"
+          },
+          {
+            "abundance": 2.649822023232206e-05,
+            "taxon": "Ustilaginomycetes"
+          },
+          {
+            "abundance": 1.0729292353993331e-05,
+            "taxon": "GS19"
+          },
+          {
+            "abundance": 5.973434972044005e-06,
+            "taxon": "Exobasidiomycetes"
+          }
+        ],
+        "top10": [
+          {
+            "abundance": 0.8550515961074178,
+            "taxon": "Agaricomycetes"
+          },
+          {
+            "abundance": 0.04857474460333972,
+            "taxon": "Sordariomycetes"
+          },
+          {
+            "abundance": 0.0391090863898518,
+            "taxon": "Dothideomycetes"
+          },
+          {
+            "abundance": 0.021260882875622427,
+            "taxon": "Pezizomycetes"
+          },
+          {
+            "abundance": 0.017048746954611168,
+            "taxon": "Mortierellomycetes"
+          },
+          {
+            "abundance": 0.007416763643661651,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.003470366379986241,
+            "taxon": "Leotiomycetes"
+          },
+          {
+            "abundance": 0.00332766909289367,
+            "taxon": "Eurotiomycetes"
+          },
+          {
+            "abundance": 0.0016465027431798143,
+            "taxon": "Glomeromycetes"
+          },
+          {
+            "abundance": 0.0012895638578646698,
+            "taxon": "Tremellomycetes"
+          }
+        ]
+      },
+      "family": {
+        "others": 0.14441173513225575,
+        "sample_count": 59,
+        "taxa": [
+          {
+            "abundance": 0.34216776896415035,
+            "taxon": "Thelephoraceae"
+          },
+          {
+            "abundance": 0.250473698045616,
+            "taxon": "Russulaceae"
+          },
+          {
+            "abundance": 0.08291397257828688,
+            "taxon": "Hymenogastraceae"
+          },
+          {
+            "abundance": 0.0372781001260303,
+            "taxon": "Gloniaceae"
+          },
+          {
+            "abundance": 0.028957211276251553,
+            "taxon": "Hydnangiaceae"
+          },
+          {
+            "abundance": 0.02773007711898158,
+            "taxon": "Mycenaceae"
+          },
+          {
+            "abundance": 0.02225416576226232,
+            "taxon": "Auriculariaceae"
+          },
+          {
+            "abundance": 0.02179423750377353,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.02102347697570776,
+            "taxon": "Boletaceae"
+          },
+          {
+            "abundance": 0.02099555651668369,
+            "taxon": "Pezizaceae"
+          },
+          {
+            "abundance": 0.017895940446402178,
+            "taxon": "Chaetosphaeriaceae"
+          },
+          {
+            "abundance": 0.01693554791890172,
+            "taxon": "Mortierellaceae"
+          },
+          {
+            "abundance": 0.016143211418032374,
+            "taxon": "Inocybaceae"
+          },
+          {
+            "abundance": 0.01432539426085772,
+            "taxon": "Magnaporthaceae"
+          },
+          {
+            "abundance": 0.012403138111010842,
+            "taxon": "Podoscyphaceae"
+          },
+          {
+            "abundance": 0.011952165928093724,
+            "taxon": "Sclerodermataceae"
+          },
+          {
+            "abundance": 0.007064519463616669,
+            "taxon": "Amanitaceae"
+          },
+          {
+            "abundance": 0.006548944088402437,
+            "taxon": "Clavulinaceae"
+          },
+          {
+            "abundance": 0.006139066987706354,
+            "taxon": "Astraeaceae"
+          },
+          {
+            "abundance": 0.0049665769909553225,
+            "taxon": "Nectriaceae"
+          },
+          {
+            "abundance": 0.00470599806872929,
+            "taxon": "Melanconiellaceae"
+          },
+          {
+            "abundance": 0.004040833103686109,
+            "taxon": "Ceratobasidiaceae"
+          },
+          {
+            "abundance": 0.0025223573663134533,
+            "taxon": "Hypocreales_fam_Incertae_sedis"
+          },
+          {
+            "abundance": 0.0023811775665030063,
+            "taxon": "Hydnodontaceae"
+          },
+          {
+            "abundance": 0.002207837097825494,
+            "taxon": "Herpotrichiellaceae"
+          },
+          {
+            "abundance": 0.001674593503235325,
+            "taxon": "Helotiales_fam_Incertae_sedis"
+          },
+          {
+            "abundance": 0.0016227524603449328,
+            "taxon": "Glomeraceae"
+          },
+          {
+            "abundance": 0.0013967691253830984,
+            "taxon": "Marasmiaceae"
+          },
+          {
+            "abundance": 0.0010846798237575252,
+            "taxon": "Tricholomataceae"
+          },
+          {
+            "abundance": 0.001060263407656289,
+            "taxon": "Peronosporaceae"
+          },
+          {
+            "abundance": 0.0008882230758502289,
+            "taxon": "Piskurozymaceae"
+          },
+          {
+            "abundance": 0.0007270502135191755,
+            "taxon": "Hypocreaceae"
+          },
+          {
+            "abundance": 0.0007240476002390225,
+            "taxon": "Psathyrellaceae"
+          },
+          {
+            "abundance": 0.0006787439042924467,
+            "taxon": "Thyridariaceae"
+          },
+          {
+            "abundance": 0.0005868689816423496,
+            "taxon": "Lasiosphaeriaceae"
+          },
+          {
+            "abundance": 0.0003973172973816939,
+            "taxon": "Mrakiaceae"
+          },
+          {
+            "abundance": 0.0003967985592699867,
+            "taxon": "Serendipitaceae"
+          },
+          {
+            "abundance": 0.0002925997042128423,
+            "taxon": "Sordariales_fam_Incertae_sedis"
+          },
+          {
+            "abundance": 0.00026532635893873613,
+            "taxon": "Pyronemataceae"
+          },
+          {
+            "abundance": 0.00022240966375031398,
+            "taxon": "Dermateaceae"
+          },
+          {
+            "abundance": 0.0001858766843188041,
+            "taxon": "Orbiliaceae"
+          },
+          {
+            "abundance": 0.00016940337479963487,
+            "taxon": "Ganodermataceae"
+          },
+          {
+            "abundance": 0.00015557473913290328,
+            "taxon": "Saccharomycetales_fam_Incertae_sedis"
+          },
+          {
+            "abundance": 0.00013811715280636816,
+            "taxon": "Hyaloscyphaceae"
+          },
+          {
+            "abundance": 0.00012690627129600886,
+            "taxon": "Clavicipitaceae"
+          },
+          {
+            "abundance": 0.00011192117196025906,
+            "taxon": "Didymellaceae"
+          },
+          {
+            "abundance": 0.00010335111726067103,
+            "taxon": "Xylariales_fam_Incertae_sedis"
+          },
+          {
+            "abundance": 0.00010025828735614616,
+            "taxon": "Corticiaceae"
+          },
+          {
+            "abundance": 8.99743736308024e-05,
+            "taxon": "Entolomataceae"
+          },
+          {
+            "abundance": 7.78831114941428e-05,
+            "taxon": "Trichomeriaceae"
+          },
+          {
+            "abundance": 7.349475010360642e-05,
+            "taxon": "Agaricaceae"
+          },
+          {
+            "abundance": 5.475475709329627e-05,
+            "taxon": "Xylariaceae"
+          },
+          {
+            "abundance": 5.22146717098191e-05,
+            "taxon": "Helotiaceae"
+          },
+          {
+            "abundance": 4.500048887403466e-05,
+            "taxon": "Sordariaceae"
+          },
+          {
+            "abundance": 4.017310247622506e-05,
+            "taxon": "Sebacinaceae"
+          },
+          {
+            "abundance": 3.8785246092386455e-05,
+            "taxon": "Venturiaceae"
+          },
+          {
+            "abundance": 3.736440971561004e-05,
+            "taxon": "Melanommataceae"
+          },
+          {
+            "abundance": 3.715214188864057e-05,
+            "taxon": "Hymenochaetales_fam_Incertae_sedis"
+          },
+          {
+            "abundance": 3.7035573741440825e-05,
+            "taxon": "Kickxellaceae"
+          },
+          {
+            "abundance": 3.403679427227888e-05,
+            "taxon": "Cyphellophoraceae"
+          },
+          {
+            "abundance": 2.793381674839315e-05,
+            "taxon": "Dictyosporiaceae"
+          },
+          {
+            "abundance": 2.6699919434123386e-05,
+            "taxon": "Sympoventuriaceae"
+          },
+          {
+            "abundance": 2.649822023232206e-05,
+            "taxon": "Ustilaginaceae"
+          },
+          {
+            "abundance": 2.5833291918868315e-05,
+            "taxon": "Microascaceae"
+          },
+          {
+            "abundance": 2.312883887987392e-05,
+            "taxon": "Minutisphaeraceae"
+          },
+          {
+            "abundance": 2.222096576007286e-05,
+            "taxon": "Debaryomycetaceae"
+          },
+          {
+            "abundance": 2.16911590300307e-05,
+            "taxon": "Capnodiaceae"
+          },
+          {
+            "abundance": 2.1573168836500236e-05,
+            "taxon": "Plectosphaerellaceae"
+          },
+          {
+            "abundance": 1.9605858135144046e-05,
+            "taxon": "Didymosphaeriaceae"
+          },
+          {
+            "abundance": 1.9151584793641673e-05,
+            "taxon": "Wiesneriomycetaceae"
+          },
+          {
+            "abundance": 1.7830568233712566e-05,
+            "taxon": "Teratosphaeriaceae"
+          },
+          {
+            "abundance": 1.7808860023673692e-05,
+            "taxon": "Cortinariaceae"
+          },
+          {
+            "abundance": 1.7237550634093048e-05,
+            "taxon": "Irpicaceae"
+          },
+          {
+            "abundance": 1.6741644267374633e-05,
+            "taxon": "Sordariomycetes_fam_Incertae_sedis"
+          },
+          {
+            "abundance": 1.5670388551622437e-05,
+            "taxon": "Chaetomiaceae"
+          },
+          {
+            "abundance": 1.5538940792479615e-05,
+            "taxon": "Cephalothecaceae"
+          },
+          {
+            "abundance": 1.3184423696328669e-05,
+            "taxon": "Ophiocordycipitaceae"
+          },
+          {
+            "abundance": 1.251156892714662e-05,
+            "taxon": "Sporidiobolaceae"
+          },
+          {
+            "abundance": 1.2193272923366502e-05,
+            "taxon": "Bionectriaceae"
+          },
+          {
+            "abundance": 9.657772261807495e-06,
+            "taxon": "Phaeosphaeriaceae"
+          },
+          {
+            "abundance": 9.220047264497724e-06,
+            "taxon": "Leucosporidiaceae"
+          },
+          {
+            "abundance": 7.602694299000327e-06,
+            "taxon": "Cordycipitaceae"
+          },
+          {
+            "abundance": 6.7058077212458324e-06,
+            "taxon": "Aspergillaceae"
+          },
+          {
+            "abundance": 6.441641950231813e-06,
+            "taxon": "Mycosphaerellaceae"
+          },
+          {
+            "abundance": 5.973434972044005e-06,
+            "taxon": "Entylomataceae"
+          },
+          {
+            "abundance": 5.816461641989585e-06,
+            "taxon": "Reticulascaceae"
+          },
+          {
+            "abundance": 5.364646176996666e-06,
+            "taxon": "Onygenaceae"
+          },
+          {
+            "abundance": 5.10617142822875e-06,
+            "taxon": "Trichocomaceae"
+          },
+          {
+            "abundance": 5.053330903243608e-06,
+            "taxon": "Cucurbitariaceae"
+          },
+          {
+            "abundance": 4.023484632747499e-06,
+            "taxon": "Tremellaceae"
+          },
+          {
+            "abundance": 3.7897275604872493e-06,
+            "taxon": "Strophariaceae"
+          },
+          {
+            "abundance": 3.4951530907194595e-06,
+            "taxon": "Glomerellaceae"
+          }
+        ],
+        "top10": [
+          {
+            "abundance": 0.34216776896415035,
+            "taxon": "Thelephoraceae"
+          },
+          {
+            "abundance": 0.250473698045616,
+            "taxon": "Russulaceae"
+          },
+          {
+            "abundance": 0.08291397257828688,
+            "taxon": "Hymenogastraceae"
+          },
+          {
+            "abundance": 0.0372781001260303,
+            "taxon": "Gloniaceae"
+          },
+          {
+            "abundance": 0.028957211276251553,
+            "taxon": "Hydnangiaceae"
+          },
+          {
+            "abundance": 0.02773007711898158,
+            "taxon": "Mycenaceae"
+          },
+          {
+            "abundance": 0.02225416576226232,
+            "taxon": "Auriculariaceae"
+          },
+          {
+            "abundance": 0.02179423750377353,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.02102347697570776,
+            "taxon": "Boletaceae"
+          },
+          {
+            "abundance": 0.02099555651668369,
+            "taxon": "Pezizaceae"
+          }
+        ]
+      },
+      "genus": {
+        "others": 0.18977870935770108,
+        "sample_count": 59,
+        "taxa": [
+          {
+            "abundance": 0.20648397688133666,
+            "taxon": "Tomentella"
+          },
+          {
+            "abundance": 0.1577826450671045,
+            "taxon": "Russula"
+          },
+          {
+            "abundance": 0.13041985506896595,
+            "taxon": "Thelephora"
+          },
+          {
+            "abundance": 0.09269105297851149,
+            "taxon": "Lactarius"
+          },
+          {
+            "abundance": 0.07085071970103757,
+            "taxon": "Hymenogaster"
+          },
+          {
+            "abundance": 0.0372781001260303,
+            "taxon": "Cenococcum"
+          },
+          {
+            "abundance": 0.035607554319338014,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.028957211276251553,
+            "taxon": "Laccaria"
+          },
+          {
+            "abundance": 0.027896009461460498,
+            "taxon": "Mycena"
+          },
+          {
+            "abundance": 0.02225416576226232,
+            "taxon": "Auricularia"
+          },
+          {
+            "abundance": 0.02102347697570776,
+            "taxon": "Hortiboletus"
+          },
+          {
+            "abundance": 0.01814466712705816,
+            "taxon": "Peziza"
+          },
+          {
+            "abundance": 0.017782659766530533,
+            "taxon": "Rattania"
+          },
+          {
+            "abundance": 0.0160540703277957,
+            "taxon": "Inocybe"
+          },
+          {
+            "abundance": 0.01432539426085772,
+            "taxon": "Mycoleptodiscus"
+          },
+          {
+            "abundance": 0.012403138111010842,
+            "taxon": "Hypochnicium"
+          },
+          {
+            "abundance": 0.011952165928093724,
+            "taxon": "Scleroderma"
+          },
+          {
+            "abundance": 0.0112087740036654,
+            "taxon": "Hebeloma"
+          },
+          {
+            "abundance": 0.009197790307966063,
+            "taxon": "Mortierella"
+          },
+          {
+            "abundance": 0.007737757610935656,
+            "taxon": "Linnemannia"
+          },
+          {
+            "abundance": 0.007064519463616669,
+            "taxon": "Amanita"
+          },
+          {
+            "abundance": 0.006548944088402437,
+            "taxon": "Clavulina"
+          },
+          {
+            "abundance": 0.006139066987706354,
+            "taxon": "Astraeus"
+          },
+          {
+            "abundance": 0.00470599806872929,
+            "taxon": "Melanconiella"
+          },
+          {
+            "abundance": 0.0025223573663134533,
+            "taxon": "Acremonium"
+          },
+          {
+            "abundance": 0.0023811775665030063,
+            "taxon": "Trechispora"
+          },
+          {
+            "abundance": 0.0022428501431663865,
+            "taxon": "Fusarium"
+          },
+          {
+            "abundance": 0.002046368515606055,
+            "taxon": "Scotopezia"
+          },
+          {
+            "abundance": 0.0016008157124128722,
+            "taxon": "Ceratobasidium"
+          },
+          {
+            "abundance": 0.0012861380872851262,
+            "taxon": "Funneliformis"
+          },
+          {
+            "abundance": 0.0011789571255131613,
+            "taxon": "Rhizoctonia"
+          },
+          {
+            "abundance": 0.001060263407656289,
+            "taxon": "Phytophthora"
+          },
+          {
+            "abundance": 0.0008882230758502289,
+            "taxon": "Solicoccozyma"
+          },
+          {
+            "abundance": 0.0008125843710635493,
+            "taxon": "Delicatula"
+          },
+          {
+            "abundance": 0.0008022870842228079,
+            "taxon": "Mycoarthris"
+          },
+          {
+            "abundance": 0.0007832076428512133,
+            "taxon": "Exophiala"
+          },
+          {
+            "abundance": 0.0007351407917030155,
+            "taxon": "Dactylonectria"
+          },
+          {
+            "abundance": 0.0007294832884414013,
+            "taxon": "Ilyonectria"
+          },
+          {
+            "abundance": 0.0007270502135191755,
+            "taxon": "Trichoderma"
+          },
+          {
+            "abundance": 0.0006787439042924467,
+            "taxon": "Roussoella"
+          },
+          {
+            "abundance": 0.0005868689816423496,
+            "taxon": "Podospora"
+          },
+          {
+            "abundance": 0.0005054061770067029,
+            "taxon": "Gliocladiopsis"
+          },
+          {
+            "abundance": 0.000493422978414222,
+            "taxon": "Cladophialophora"
+          },
+          {
+            "abundance": 0.0003973172973816939,
+            "taxon": "Tausonia"
+          },
+          {
+            "abundance": 0.0003067436159942622,
+            "taxon": "Volutella"
+          },
+          {
+            "abundance": 0.0002925997042128423,
+            "taxon": "Dendrosporium"
+          },
+          {
+            "abundance": 0.00022240966375031398,
+            "taxon": "Pezicula"
+          },
+          {
+            "abundance": 0.00020095060481477615,
+            "taxon": "Pseudaleuria"
+          },
+          {
+            "abundance": 0.00016940337479963487,
+            "taxon": "Ganoderma"
+          },
+          {
+            "abundance": 0.00015557473913290328,
+            "taxon": "Candida"
+          },
+          {
+            "abundance": 0.00012598417070271113,
+            "taxon": "Coprinellus"
+          },
+          {
+            "abundance": 0.00012105872635764433,
+            "taxon": "Dactylaria"
+          },
+          {
+            "abundance": 7.78831114941428e-05,
+            "taxon": "Trichomerium"
+          },
+          {
+            "abundance": 6.634283120605818e-05,
+            "taxon": "Glomus"
+          },
+          {
+            "abundance": 6.1434239139136e-05,
+            "taxon": "Castanediella"
+          },
+          {
+            "abundance": 5.571335557833601e-05,
+            "taxon": "Entoloma"
+          },
+          {
+            "abundance": 5.475475709329627e-05,
+            "taxon": "Xylaria"
+          },
+          {
+            "abundance": 5.22146717098191e-05,
+            "taxon": "Hymenoscyphus"
+          },
+          {
+            "abundance": 4.830804993077124e-05,
+            "taxon": "Metacordyceps"
+          },
+          {
+            "abundance": 4.4567349106779775e-05,
+            "taxon": "Pochonia"
+          },
+          {
+            "abundance": 3.715214188864057e-05,
+            "taxon": "Resinicium"
+          },
+          {
+            "abundance": 3.7035573741440825e-05,
+            "taxon": "Ramicandelaber"
+          },
+          {
+            "abundance": 3.42610180524664e-05,
+            "taxon": "Clitopilus"
+          },
+          {
+            "abundance": 3.4169163167124266e-05,
+            "taxon": "Phialemoniopsis"
+          },
+          {
+            "abundance": 3.403679427227888e-05,
+            "taxon": "Cyphellophora"
+          },
+          {
+            "abundance": 3.403087225845784e-05,
+            "taxon": "Metarhizium"
+          },
+          {
+            "abundance": 3.2615815467589964e-05,
+            "taxon": "Calonectria"
+          },
+          {
+            "abundance": 3.2420835113024474e-05,
+            "taxon": "Micropsalliota"
+          },
+          {
+            "abundance": 2.793381674839315e-05,
+            "taxon": "Dictyosporium"
+          },
+          {
+            "abundance": 2.6699919434123386e-05,
+            "taxon": "Ochroconis"
+          },
+          {
+            "abundance": 2.649822023232206e-05,
+            "taxon": "Moesziomyces"
+          },
+          {
+            "abundance": 2.60169787848222e-05,
+            "taxon": "Capronia"
+          },
+          {
+            "abundance": 2.5682296270847732e-05,
+            "taxon": "Helvellosebacina"
+          },
+          {
+            "abundance": 2.5549612796726908e-05,
+            "taxon": "Mariannaea"
+          },
+          {
+            "abundance": 2.4242299683589602e-05,
+            "taxon": "Pleotrichocladium"
+          },
+          {
+            "abundance": 2.345814831969187e-05,
+            "taxon": "Hydropus"
+          },
+          {
+            "abundance": 2.312883887987392e-05,
+            "taxon": "Minutisphaera"
+          },
+          {
+            "abundance": 2.222096576007286e-05,
+            "taxon": "Debaryomyces"
+          },
+          {
+            "abundance": 2.16911590300307e-05,
+            "taxon": "Leptoxyphium"
+          },
+          {
+            "abundance": 2.1573168836500236e-05,
+            "taxon": "Plectosphaerella"
+          },
+          {
+            "abundance": 2.1094144640917484e-05,
+            "taxon": "Cylindrocladiella"
+          },
+          {
+            "abundance": 2.0503250145596236e-05,
+            "taxon": "Dictyochaeta"
+          },
+          {
+            "abundance": 1.9605858135144046e-05,
+            "taxon": "Paraconiothyrium"
+          },
+          {
+            "abundance": 1.9151584793641673e-05,
+            "taxon": "Spissiomyces"
+          },
+          {
+            "abundance": 1.9007452716156896e-05,
+            "taxon": "Amaurodon"
+          },
+          {
+            "abundance": 1.8583253238899436e-05,
+            "taxon": "Gamsia"
+          },
+          {
+            "abundance": 1.7808860023673692e-05,
+            "taxon": "Cortinarius"
+          },
+          {
+            "abundance": 1.7237550634093048e-05,
+            "taxon": "Ceriporia"
+          },
+          {
+            "abundance": 1.6741644267374633e-05,
+            "taxon": "Distoseptispora"
+          },
+          {
+            "abundance": 1.6416134439903546e-05,
+            "taxon": "Codinaeopsis"
+          },
+          {
+            "abundance": 1.579635054744369e-05,
+            "taxon": "Phoma"
+          },
+          {
+            "abundance": 1.5538940792479615e-05,
+            "taxon": "Cephalotheca"
+          },
+          {
+            "abundance": 1.475277698674083e-05,
+            "taxon": "Agaricus"
+          },
+          {
+            "abundance": 1.449080620537733e-05,
+            "taxon": "Sebacina"
+          },
+          {
+            "abundance": 1.4305723138657774e-05,
+            "taxon": "Leucoagaricus"
+          },
+          {
+            "abundance": 1.3807083600965067e-05,
+            "taxon": "Devriesia"
+          },
+          {
+            "abundance": 1.3184423696328669e-05,
+            "taxon": "Ophiocordyceps"
+          },
+          {
+            "abundance": 1.251156892714662e-05,
+            "taxon": "Rhodotorula"
+          },
+          {
+            "abundance": 1.2193272923366502e-05,
+            "taxon": "Clonostachys"
+          },
+          {
+            "abundance": 9.220047264497724e-06,
+            "taxon": "Leucosporidium"
+          },
+          {
+            "abundance": 7.74771495441077e-06,
+            "taxon": "Subulispora"
+          },
+          {
+            "abundance": 7.602694299000327e-06,
+            "taxon": "Beauveria"
+          },
+          {
+            "abundance": 7.250038679968876e-06,
+            "taxon": "Pseudallescheria"
+          },
+          {
+            "abundance": 6.7058077212458324e-06,
+            "taxon": "Aspergillus"
+          },
+          {
+            "abundance": 6.435312098458907e-06,
+            "taxon": "Phialophora"
+          },
+          {
+            "abundance": 5.973434972044005e-06,
+            "taxon": "Entyloma"
+          },
+          {
+            "abundance": 5.816461641989585e-06,
+            "taxon": "Pseudoacrodictys"
+          },
+          {
+            "abundance": 5.5827724401276116e-06,
+            "taxon": "Hyaloscypha"
+          },
+          {
+            "abundance": 5.364646176996666e-06,
+            "taxon": "Mallochia"
+          },
+          {
+            "abundance": 5.10617142822875e-06,
+            "taxon": "Talaromyces"
+          },
+          {
+            "abundance": 5.053330903243608e-06,
+            "taxon": "Pyrenochaeta"
+          },
+          {
+            "abundance": 4.023484632747499e-06,
+            "taxon": "Cryptococcus"
+          },
+          {
+            "abundance": 3.7897275604872493e-06,
+            "taxon": "Galerina"
+          },
+          {
+            "abundance": 3.4951530907194595e-06,
+            "taxon": "Colletotrichum"
+          },
+          {
+            "abundance": 3.364517300094282e-06,
+            "taxon": "Farlowiella"
+          }
+        ],
+        "top10": [
+          {
+            "abundance": 0.20648397688133666,
+            "taxon": "Tomentella"
+          },
+          {
+            "abundance": 0.1577826450671045,
+            "taxon": "Russula"
+          },
+          {
+            "abundance": 0.13041985506896595,
+            "taxon": "Thelephora"
+          },
+          {
+            "abundance": 0.09269105297851149,
+            "taxon": "Lactarius"
+          },
+          {
+            "abundance": 0.07085071970103757,
+            "taxon": "Hymenogaster"
+          },
+          {
+            "abundance": 0.0372781001260303,
+            "taxon": "Cenococcum"
+          },
+          {
+            "abundance": 0.035607554319338014,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.028957211276251553,
+            "taxon": "Laccaria"
+          },
+          {
+            "abundance": 0.027896009461460498,
+            "taxon": "Mycena"
+          },
+          {
+            "abundance": 0.02225416576226232,
+            "taxon": "Auricularia"
+          }
+        ]
+      },
+      "order": {
+        "others": 0.06214355263583716,
+        "sample_count": 59,
+        "taxa": [
+          {
+            "abundance": 0.34216776896415035,
+            "taxon": "Thelephorales"
+          },
+          {
+            "abundance": 0.2504786156379449,
+            "taxon": "Russulales"
+          },
+          {
+            "abundance": 0.17473370134020086,
+            "taxon": "Agaricales"
+          },
+          {
+            "abundance": 0.03911470989150784,
+            "taxon": "Boletales"
+          },
+          {
+            "abundance": 0.0372781001260303,
+            "taxon": "Mytilinidales"
+          },
+          {
+            "abundance": 0.022258132528008415,
+            "taxon": "Auriculariales"
+          },
+          {
+            "abundance": 0.021260882875622427,
+            "taxon": "Pezizales"
+          },
+          {
+            "abundance": 0.01919039478522867,
+            "taxon": "Chaetosphaeriales"
+          },
+          {
+            "abundance": 0.017048746954611168,
+            "taxon": "Mortierellales"
+          },
+          {
+            "abundance": 0.01432539426085772,
+            "taxon": "Magnaporthales"
+          },
+          {
+            "abundance": 0.012605112335059765,
+            "taxon": "Polyporales"
+          },
+          {
+            "abundance": 0.010720226566495007,
+            "taxon": "Cantharellales"
+          },
+          {
+            "abundance": 0.008663049221371117,
+            "taxon": "Hypocreales"
+          },
+          {
+            "abundance": 0.00805559588281494,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.00470599806872929,
+            "taxon": "Diaporthales"
+          },
+          {
+            "abundance": 0.0033104924675671984,
+            "taxon": "Chaetothyriales"
+          },
+          {
+            "abundance": 0.0033027433015489667,
+            "taxon": "Helotiales"
+          },
+          {
+            "abundance": 0.002389959871108125,
+            "taxon": "Trechisporales"
+          },
+          {
+            "abundance": 0.0016465027431798143,
+            "taxon": "Glomerales"
+          },
+          {
+            "abundance": 0.0014617039271282003,
+            "taxon": "Pleosporales"
+          },
+          {
+            "abundance": 0.001060263407656289,
+            "taxon": "Peronosporales"
+          },
+          {
+            "abundance": 0.0009658081935604824,
+            "taxon": "Sordariales"
+          },
+          {
+            "abundance": 0.0008882230758502289,
+            "taxon": "Filobasidiales"
+          },
+          {
+            "abundance": 0.00043697166174621173,
+            "taxon": "Sebacinales"
+          },
+          {
+            "abundance": 0.0003973172973816939,
+            "taxon": "Cystofilobasidiales"
+          },
+          {
+            "abundance": 0.0002696176697890853,
+            "taxon": "Xylariales"
+          },
+          {
+            "abundance": 0.00020795625082354512,
+            "taxon": "Saccharomycetales"
+          },
+          {
+            "abundance": 0.00018642055606833916,
+            "taxon": "GS11"
+          },
+          {
+            "abundance": 0.0001858766843188041,
+            "taxon": "Orbiliales"
+          },
+          {
+            "abundance": 0.00017890045443452773,
+            "taxon": "Capnodiales"
+          },
+          {
+            "abundance": 0.00010025828735614616,
+            "taxon": "Corticiales"
+          },
+          {
+            "abundance": 6.548516552650984e-05,
+            "taxon": "Venturiales"
+          },
+          {
+            "abundance": 4.388906939439292e-05,
+            "taxon": "Thelebolales"
+          },
+          {
+            "abundance": 3.715214188864057e-05,
+            "taxon": "Hymenochaetales"
+          },
+          {
+            "abundance": 3.7035573741440825e-05,
+            "taxon": "Kickxellales"
+          },
+          {
+            "abundance": 3.088478356920928e-05,
+            "taxon": "Glomerellales"
+          },
+          {
+            "abundance": 2.649822023232206e-05,
+            "taxon": "Ustilaginales"
+          },
+          {
+            "abundance": 2.5833291918868315e-05,
+            "taxon": "Microascales"
+          },
+          {
+            "abundance": 2.312883887987392e-05,
+            "taxon": "Minutisphaerales"
+          },
+          {
+            "abundance": 1.9151584793641673e-05,
+            "taxon": "Tubeufiales"
+          },
+          {
+            "abundance": 1.6741644267374633e-05,
+            "taxon": "Sordariomycetes_ord_Incertae_sedis"
+          },
+          {
+            "abundance": 1.4227458083842759e-05,
+            "taxon": "Leucosporidiales"
+          },
+          {
+            "abundance": 1.4112533340860018e-05,
+            "taxon": "Myrmecridiales"
+          },
+          {
+            "abundance": 1.251156892714662e-05,
+            "taxon": "Sporidiobolales"
+          },
+          {
+            "abundance": 1.1811979149474583e-05,
+            "taxon": "Eurotiales"
+          },
+          {
+            "abundance": 1.0729292353993331e-05,
+            "taxon": "GS19"
+          },
+          {
+            "abundance": 5.973434972044005e-06,
+            "taxon": "Entylomatales"
+          },
+          {
+            "abundance": 5.364646176996666e-06,
+            "taxon": "Onygenales"
+          },
+          {
+            "abundance": 4.023484632747499e-06,
+            "taxon": "Tremellales"
+          }
+        ],
+        "top10": [
+          {
+            "abundance": 0.34216776896415035,
+            "taxon": "Thelephorales"
+          },
+          {
+            "abundance": 0.2504786156379449,
+            "taxon": "Russulales"
+          },
+          {
+            "abundance": 0.17473370134020086,
+            "taxon": "Agaricales"
+          },
+          {
+            "abundance": 0.03911470989150784,
+            "taxon": "Boletales"
+          },
+          {
+            "abundance": 0.0372781001260303,
+            "taxon": "Mytilinidales"
+          },
+          {
+            "abundance": 0.022258132528008415,
+            "taxon": "Auriculariales"
+          },
+          {
+            "abundance": 0.021260882875622427,
+            "taxon": "Pezizales"
+          },
+          {
+            "abundance": 0.01919039478522867,
+            "taxon": "Chaetosphaeriales"
+          },
+          {
+            "abundance": 0.017048746954611168,
+            "taxon": "Mortierellales"
+          },
+          {
+            "abundance": 0.01432539426085772,
+            "taxon": "Magnaporthales"
+          }
+        ]
+      },
+      "phylum": {
+        "others": 0,
+        "sample_count": 59,
+        "taxa": [
+          {
+            "abundance": 0.8577452082839156,
+            "taxon": "Basidiomycota"
+          },
+          {
+            "abundance": 0.11739692344785847,
+            "taxon": "Ascomycota"
+          },
+          {
+            "abundance": 0.017381618379914816,
+            "taxon": "Mortierellomycota"
+          },
+          {
+            "abundance": 0.0058214364025942576,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.001060263407656289,
+            "taxon": "Oomycota"
+          },
+          {
+            "abundance": 0.00036036465589468764,
+            "taxon": "Glomeromycota"
+          },
+          {
+            "abundance": 0.00018642055606833916,
+            "taxon": "Rozellomycota"
+          },
+          {
+            "abundance": 4.776486609543415e-05,
+            "taxon": "Kickxellomycota"
+          }
+        ],
+        "top10": [
+          {
+            "abundance": 0.8577452082839156,
+            "taxon": "Basidiomycota"
+          },
+          {
+            "abundance": 0.11739692344785847,
+            "taxon": "Ascomycota"
+          },
+          {
+            "abundance": 0.017381618379914816,
+            "taxon": "Mortierellomycota"
+          },
+          {
+            "abundance": 0.0058214364025942576,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.001060263407656289,
+            "taxon": "Oomycota"
+          },
+          {
+            "abundance": 0.00036036465589468764,
+            "taxon": "Glomeromycota"
+          },
+          {
+            "abundance": 0.00018642055606833916,
+            "taxon": "Rozellomycota"
+          },
+          {
+            "abundance": 4.776486609543415e-05,
+            "taxon": "Kickxellomycota"
+          }
+        ]
+      },
+      "species": {
+        "others": 0.010453340690643641,
+        "sample_count": 59,
+        "taxa": [
+          {
+            "abundance": 0.7478703187441592,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.0706302029493309,
+            "taxon": "Russula_recondita_SH1528312.08FU"
+          },
+          {
+            "abundance": 0.06783513774016146,
+            "taxon": "Lactarius_kesiyae_SH1632892.08FU"
+          },
+          {
+            "abundance": 0.03726046897396985,
+            "taxon": "Cenococcum_geophilum_SH1639591.08FU"
+          },
+          {
+            "abundance": 0.024855915238350023,
+            "taxon": "Lactarius_tangerinus_SH1632922.08FU"
+          },
+          {
+            "abundance": 0.01497386932687291,
+            "taxon": "Russula_violeipes_SH1527633.08FU"
+          },
+          {
+            "abundance": 0.012781083334826344,
+            "taxon": "Mycoleptodiscus_terrestris_SH1562622.08FU"
+          },
+          {
+            "abundance": 0.007064519463616669,
+            "taxon": "Amanita_griseofolia_SH1611317.08FU"
+          },
+          {
+            "abundance": 0.0038196799150350094,
+            "taxon": "Mortierella_zonata_SH1557074.08FU"
+          },
+          {
+            "abundance": 0.0024554636230315063,
+            "taxon": "Acremonium_nepalense_SH1644391.08FU"
+          },
+          {
+            "abundance": 0.001438233090998328,
+            "taxon": "Mortierella_exigua_SH1557028.08FU"
+          },
+          {
+            "abundance": 0.0008022870842228079,
+            "taxon": "Mycoarthris_corallina_SH1522938.08FU"
+          },
+          {
+            "abundance": 0.0007960649975552833,
+            "taxon": "Delicatula_integrella_SH1567106.08FU"
+          },
+          {
+            "abundance": 0.0007351407917030155,
+            "taxon": "Dactylonectria_anthuriicola_SH1546329.08FU"
+          },
+          {
+            "abundance": 0.0006787439042924467,
+            "taxon": "Roussoella_solani_SH1637047.08FU"
+          },
+          {
+            "abundance": 0.0006633701597342734,
+            "taxon": "Peziza_ostracoderma_SH1630803.08FU"
+          },
+          {
+            "abundance": 0.0006119723383407982,
+            "taxon": "Solicoccozyma_terricola_SH1649268.08FU"
+          },
+          {
+            "abundance": 0.0005054061770067029,
+            "taxon": "Gliocladiopsis_peggii_SH1919123.08FU"
+          },
+          {
+            "abundance": 0.0004612707030553042,
+            "taxon": "Cladophialophora_chaetospira_SH1529584.08FU"
+          },
+          {
+            "abundance": 0.0004477909631127342,
+            "taxon": "Ilyonectria_mors-panacis_SH1546325.08FU"
+          },
+          {
+            "abundance": 0.0003973172973816939,
+            "taxon": "Tausonia_pullulans_SH1650607.08FU"
+          },
+          {
+            "abundance": 0.00029477983007196744,
+            "taxon": "Trichoderma_virens_SH1187918.08FU"
+          },
+          {
+            "abundance": 0.0002925997042128423,
+            "taxon": "Dendrosporium_lobatum_SH1648728.08FU"
+          },
+          {
+            "abundance": 0.0002762507375094306,
+            "taxon": "Solicoccozyma_terrea_SH1649269.08FU"
+          },
+          {
+            "abundance": 0.0002654984413554328,
+            "taxon": "Trichoderma_hamatum_SH1568784.08FU"
+          },
+          {
+            "abundance": 0.00022240966375031398,
+            "taxon": "Pezicula_radicicola_SH2169991.08FU"
+          },
+          {
+            "abundance": 0.00018369574754493047,
+            "taxon": "Ilyonectria_liriodendri_SH1546340.08FU"
+          },
+          {
+            "abundance": 0.00016940337479963487,
+            "taxon": "Ganoderma_australe_SH1555690.08FU"
+          },
+          {
+            "abundance": 0.00015557473913290328,
+            "taxon": "Candida_albicans_SH1570384.08FU"
+          },
+          {
+            "abundance": 0.00012105872635764433,
+            "taxon": "Dactylaria_acaciae_SH1585532.08FU"
+          },
+          {
+            "abundance": 7.78831114941428e-05,
+            "taxon": "Trichomerium_dioscoreae_SH1185708.08FU"
+          },
+          {
+            "abundance": 6.1434239139136e-05,
+            "taxon": "Castanediella_malaysiana_SH1733315.08FU"
+          },
+          {
+            "abundance": 5.49012097417728e-05,
+            "taxon": "Mortierella_alpina_SH1650283.08FU"
+          },
+          {
+            "abundance": 5.22146717098191e-05,
+            "taxon": "Hymenoscyphus_serotinus_SH1564462.08FU"
+          },
+          {
+            "abundance": 4.6393985923031714e-05,
+            "taxon": "Trichoderma_spirale_SH1567965.08FU"
+          },
+          {
+            "abundance": 4.03780374577764e-05,
+            "taxon": "Ilyonectria_robusta_SH1546327.08FU"
+          },
+          {
+            "abundance": 3.4169163167124266e-05,
+            "taxon": "Phialemoniopsis_pluriloculosa_SH1541595.08FU"
+          },
+          {
+            "abundance": 3.403679427227888e-05,
+            "taxon": "Cyphellophora_gamsii_SH1636090.08FU"
+          },
+          {
+            "abundance": 3.403087225845784e-05,
+            "taxon": "Metarhizium_flavoviride_SH1552457.08FU"
+          },
+          {
+            "abundance": 3.383978121789861e-05,
+            "taxon": "Volutella_ciliata_SH1561539.08FU"
+          },
+          {
+            "abundance": 3.2615815467589964e-05,
+            "taxon": "Calonectria_blephiliae_SH2456108.08FU"
+          },
+          {
+            "abundance": 3.2420835113024474e-05,
+            "taxon": "Micropsalliota_pseudoarginea_SH1547442.08FU"
+          },
+          {
+            "abundance": 2.793381674839315e-05,
+            "taxon": "Dictyosporium_heptasporum_SH1515607.08FU"
+          },
+          {
+            "abundance": 2.649822023232206e-05,
+            "taxon": "Moesziomyces_aphidis_SH1509407.08FU"
+          },
+          {
+            "abundance": 2.60169787848222e-05,
+            "taxon": "Capronia_pilosella_SH1529621.08FU"
+          },
+          {
+            "abundance": 2.4853815501662636e-05,
+            "taxon": "Trichoderma_lixii_SH1738437.08FU"
+          },
+          {
+            "abundance": 2.4242299683589602e-05,
+            "taxon": "Pleotrichocladium_opacum_SH2564572.08FU"
+          },
+          {
+            "abundance": 2.312883887987392e-05,
+            "taxon": "Minutisphaera_aspera_SH1650774.08FU"
+          },
+          {
+            "abundance": 2.16911590300307e-05,
+            "taxon": "Leptoxyphium_glochidion_SH1714997.08FU"
+          },
+          {
+            "abundance": 2.1573168836500236e-05,
+            "taxon": "Plectosphaerella_niemeijerarum_SH2097256.08FU"
+          },
+          {
+            "abundance": 1.9605858135144046e-05,
+            "taxon": "Paraconiothyrium_archidendri_SH1525457.08FU"
+          },
+          {
+            "abundance": 1.844067274673401e-05,
+            "taxon": "Ochroconis_cordanae_SH1551238.08FU"
+          },
+          {
+            "abundance": 1.7237550634093048e-05,
+            "taxon": "Ceriporia_lacerata_SH1573567.08FU"
+          },
+          {
+            "abundance": 1.6741644267374633e-05,
+            "taxon": "Distoseptispora_tectonigena_SH1144189.08FU"
+          },
+          {
+            "abundance": 1.6416134439903546e-05,
+            "taxon": "Codinaeopsis_gonytrichoides_SH1153715.08FU"
+          },
+          {
+            "abundance": 1.4820320442733572e-05,
+            "taxon": "Mariannaea_samuelsii_SH1506677.08FU"
+          },
+          {
+            "abundance": 1.386627315592718e-05,
+            "taxon": "Cenococcum_geophilum_SH1639625.08FU"
+          },
+          {
+            "abundance": 1.3184423696328669e-05,
+            "taxon": "Ophiocordyceps_sobolifera_SH1648303.08FU"
+          },
+          {
+            "abundance": 1.251156892714662e-05,
+            "taxon": "Rhodotorula_paludigena_SH1558731.08FU"
+          },
+          {
+            "abundance": 1.0729292353993331e-05,
+            "taxon": "Mariannaea_superimposita_SH1506686.08FU"
+          },
+          {
+            "abundance": 9.220047264497724e-06,
+            "taxon": "Leucosporidium_intermedium_SH1651380.08FU"
+          },
+          {
+            "abundance": 7.602694299000327e-06,
+            "taxon": "Beauveria_bassiana_SH1183149.08FU"
+          },
+          {
+            "abundance": 6.8845512934465595e-06,
+            "taxon": "Trichoderma_turrialbense_SH1567969.08FU"
+          },
+          {
+            "abundance": 6.435312098458907e-06,
+            "taxon": "Phialophora_geniculata_SH1644419.08FU"
+          },
+          {
+            "abundance": 5.973434972044005e-06,
+            "taxon": "Entyloma_gaillardianum_SH1516874.08FU"
+          },
+          {
+            "abundance": 5.816461641989585e-06,
+            "taxon": "Pseudoacrodictys_balansae_SH1176729.08FU"
+          },
+          {
+            "abundance": 5.364646176996666e-06,
+            "taxon": "Mallochia_reticulata_SH1549397.08FU"
+          },
+          {
+            "abundance": 3.364517300094282e-06,
+            "taxon": "Farlowiella_carmichaeliana_SH1654539.08FU"
+          }
+        ],
+        "top10": [
+          {
+            "abundance": 0.7478703187441592,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.0706302029493309,
+            "taxon": "Russula_recondita_SH1528312.08FU"
+          },
+          {
+            "abundance": 0.06783513774016146,
+            "taxon": "Lactarius_kesiyae_SH1632892.08FU"
+          },
+          {
+            "abundance": 0.03726046897396985,
+            "taxon": "Cenococcum_geophilum_SH1639591.08FU"
+          },
+          {
+            "abundance": 0.024855915238350023,
+            "taxon": "Lactarius_tangerinus_SH1632922.08FU"
+          },
+          {
+            "abundance": 0.01497386932687291,
+            "taxon": "Russula_violeipes_SH1527633.08FU"
+          },
+          {
+            "abundance": 0.012781083334826344,
+            "taxon": "Mycoleptodiscus_terrestris_SH1562622.08FU"
+          },
+          {
+            "abundance": 0.007064519463616669,
+            "taxon": "Amanita_griseofolia_SH1611317.08FU"
+          },
+          {
+            "abundance": 0.0038196799150350094,
+            "taxon": "Mortierella_zonata_SH1557074.08FU"
+          },
+          {
+            "abundance": 0.0024554636230315063,
+            "taxon": "Acremonium_nepalense_SH1644391.08FU"
+          }
+        ]
+      }
+    },
+    "root_endosphere": {
+      "class": {
+        "others": 0.001804077351569265,
+        "sample_count": 59,
+        "taxa": [
+          {
+            "abundance": 0.8550515961074178,
+            "taxon": "Agaricomycetes"
+          },
+          {
+            "abundance": 0.04857474460333972,
+            "taxon": "Sordariomycetes"
+          },
+          {
+            "abundance": 0.0391090863898518,
+            "taxon": "Dothideomycetes"
+          },
+          {
+            "abundance": 0.021260882875622427,
+            "taxon": "Pezizomycetes"
+          },
+          {
+            "abundance": 0.017048746954611168,
+            "taxon": "Mortierellomycetes"
+          },
+          {
+            "abundance": 0.007416763643661651,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.003470366379986241,
+            "taxon": "Leotiomycetes"
+          },
+          {
+            "abundance": 0.00332766909289367,
+            "taxon": "Eurotiomycetes"
+          },
+          {
+            "abundance": 0.0016465027431798143,
+            "taxon": "Glomeromycetes"
+          },
+          {
+            "abundance": 0.0012895638578646698,
+            "taxon": "Tremellomycetes"
+          },
+          {
+            "abundance": 0.001060263407656289,
+            "taxon": "Peronosporomycetes"
+          },
+          {
+            "abundance": 0.00020795625082354512,
+            "taxon": "Saccharomycetes"
+          },
+          {
+            "abundance": 0.0001918090088425129,
+            "taxon": "Orbiliomycetes"
+          },
+          {
+            "abundance": 0.00018642055606833916,
+            "taxon": "Rozellomycotina_cls_Incertae_sedis"
+          },
+          {
+            "abundance": 7.739160687877874e-05,
+            "taxon": "Microbotryomycetes"
+          },
+          {
+            "abundance": 3.7035573741440825e-05,
+            "taxon": "Kickxellomycetes"
+          },
+          {
+            "abundance": 2.649822023232206e-05,
+            "taxon": "Ustilaginomycetes"
+          },
+          {
+            "abundance": 1.0729292353993331e-05,
+            "taxon": "GS19"
+          },
+          {
+            "abundance": 5.973434972044005e-06,
+            "taxon": "Exobasidiomycetes"
+          }
+        ],
+        "top10": [
+          {
+            "abundance": 0.8550515961074178,
+            "taxon": "Agaricomycetes"
+          },
+          {
+            "abundance": 0.04857474460333972,
+            "taxon": "Sordariomycetes"
+          },
+          {
+            "abundance": 0.0391090863898518,
+            "taxon": "Dothideomycetes"
+          },
+          {
+            "abundance": 0.021260882875622427,
+            "taxon": "Pezizomycetes"
+          },
+          {
+            "abundance": 0.017048746954611168,
+            "taxon": "Mortierellomycetes"
+          },
+          {
+            "abundance": 0.007416763643661651,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.003470366379986241,
+            "taxon": "Leotiomycetes"
+          },
+          {
+            "abundance": 0.00332766909289367,
+            "taxon": "Eurotiomycetes"
+          },
+          {
+            "abundance": 0.0016465027431798143,
+            "taxon": "Glomeromycetes"
+          },
+          {
+            "abundance": 0.0012895638578646698,
+            "taxon": "Tremellomycetes"
+          }
+        ]
+      },
+      "family": {
+        "others": 0.14441173513225575,
+        "sample_count": 59,
+        "taxa": [
+          {
+            "abundance": 0.34216776896415035,
+            "taxon": "Thelephoraceae"
+          },
+          {
+            "abundance": 0.250473698045616,
+            "taxon": "Russulaceae"
+          },
+          {
+            "abundance": 0.08291397257828688,
+            "taxon": "Hymenogastraceae"
+          },
+          {
+            "abundance": 0.0372781001260303,
+            "taxon": "Gloniaceae"
+          },
+          {
+            "abundance": 0.028957211276251553,
+            "taxon": "Hydnangiaceae"
+          },
+          {
+            "abundance": 0.02773007711898158,
+            "taxon": "Mycenaceae"
+          },
+          {
+            "abundance": 0.02225416576226232,
+            "taxon": "Auriculariaceae"
+          },
+          {
+            "abundance": 0.02179423750377353,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.02102347697570776,
+            "taxon": "Boletaceae"
+          },
+          {
+            "abundance": 0.02099555651668369,
+            "taxon": "Pezizaceae"
+          },
+          {
+            "abundance": 0.017895940446402178,
+            "taxon": "Chaetosphaeriaceae"
+          },
+          {
+            "abundance": 0.01693554791890172,
+            "taxon": "Mortierellaceae"
+          },
+          {
+            "abundance": 0.016143211418032374,
+            "taxon": "Inocybaceae"
+          },
+          {
+            "abundance": 0.01432539426085772,
+            "taxon": "Magnaporthaceae"
+          },
+          {
+            "abundance": 0.012403138111010842,
+            "taxon": "Podoscyphaceae"
+          },
+          {
+            "abundance": 0.011952165928093724,
+            "taxon": "Sclerodermataceae"
+          },
+          {
+            "abundance": 0.007064519463616669,
+            "taxon": "Amanitaceae"
+          },
+          {
+            "abundance": 0.006548944088402437,
+            "taxon": "Clavulinaceae"
+          },
+          {
+            "abundance": 0.006139066987706354,
+            "taxon": "Astraeaceae"
+          },
+          {
+            "abundance": 0.0049665769909553225,
+            "taxon": "Nectriaceae"
+          },
+          {
+            "abundance": 0.00470599806872929,
+            "taxon": "Melanconiellaceae"
+          },
+          {
+            "abundance": 0.004040833103686109,
+            "taxon": "Ceratobasidiaceae"
+          },
+          {
+            "abundance": 0.0025223573663134533,
+            "taxon": "Hypocreales_fam_Incertae_sedis"
+          },
+          {
+            "abundance": 0.0023811775665030063,
+            "taxon": "Hydnodontaceae"
+          },
+          {
+            "abundance": 0.002207837097825494,
+            "taxon": "Herpotrichiellaceae"
+          },
+          {
+            "abundance": 0.001674593503235325,
+            "taxon": "Helotiales_fam_Incertae_sedis"
+          },
+          {
+            "abundance": 0.0016227524603449328,
+            "taxon": "Glomeraceae"
+          },
+          {
+            "abundance": 0.0013967691253830984,
+            "taxon": "Marasmiaceae"
+          },
+          {
+            "abundance": 0.0010846798237575252,
+            "taxon": "Tricholomataceae"
+          },
+          {
+            "abundance": 0.001060263407656289,
+            "taxon": "Peronosporaceae"
+          },
+          {
+            "abundance": 0.0008882230758502289,
+            "taxon": "Piskurozymaceae"
+          },
+          {
+            "abundance": 0.0007270502135191755,
+            "taxon": "Hypocreaceae"
+          },
+          {
+            "abundance": 0.0007240476002390225,
+            "taxon": "Psathyrellaceae"
+          },
+          {
+            "abundance": 0.0006787439042924467,
+            "taxon": "Thyridariaceae"
+          },
+          {
+            "abundance": 0.0005868689816423496,
+            "taxon": "Lasiosphaeriaceae"
+          },
+          {
+            "abundance": 0.0003973172973816939,
+            "taxon": "Mrakiaceae"
+          },
+          {
+            "abundance": 0.0003967985592699867,
+            "taxon": "Serendipitaceae"
+          },
+          {
+            "abundance": 0.0002925997042128423,
+            "taxon": "Sordariales_fam_Incertae_sedis"
+          },
+          {
+            "abundance": 0.00026532635893873613,
+            "taxon": "Pyronemataceae"
+          },
+          {
+            "abundance": 0.00022240966375031398,
+            "taxon": "Dermateaceae"
+          },
+          {
+            "abundance": 0.0001858766843188041,
+            "taxon": "Orbiliaceae"
+          },
+          {
+            "abundance": 0.00016940337479963487,
+            "taxon": "Ganodermataceae"
+          },
+          {
+            "abundance": 0.00015557473913290328,
+            "taxon": "Saccharomycetales_fam_Incertae_sedis"
+          },
+          {
+            "abundance": 0.00013811715280636816,
+            "taxon": "Hyaloscyphaceae"
+          },
+          {
+            "abundance": 0.00012690627129600886,
+            "taxon": "Clavicipitaceae"
+          },
+          {
+            "abundance": 0.00011192117196025906,
+            "taxon": "Didymellaceae"
+          },
+          {
+            "abundance": 0.00010335111726067103,
+            "taxon": "Xylariales_fam_Incertae_sedis"
+          },
+          {
+            "abundance": 0.00010025828735614616,
+            "taxon": "Corticiaceae"
+          },
+          {
+            "abundance": 8.99743736308024e-05,
+            "taxon": "Entolomataceae"
+          },
+          {
+            "abundance": 7.78831114941428e-05,
+            "taxon": "Trichomeriaceae"
+          },
+          {
+            "abundance": 7.349475010360642e-05,
+            "taxon": "Agaricaceae"
+          },
+          {
+            "abundance": 5.475475709329627e-05,
+            "taxon": "Xylariaceae"
+          },
+          {
+            "abundance": 5.22146717098191e-05,
+            "taxon": "Helotiaceae"
+          },
+          {
+            "abundance": 4.500048887403466e-05,
+            "taxon": "Sordariaceae"
+          },
+          {
+            "abundance": 4.017310247622506e-05,
+            "taxon": "Sebacinaceae"
+          },
+          {
+            "abundance": 3.8785246092386455e-05,
+            "taxon": "Venturiaceae"
+          },
+          {
+            "abundance": 3.736440971561004e-05,
+            "taxon": "Melanommataceae"
+          },
+          {
+            "abundance": 3.715214188864057e-05,
+            "taxon": "Hymenochaetales_fam_Incertae_sedis"
+          },
+          {
+            "abundance": 3.7035573741440825e-05,
+            "taxon": "Kickxellaceae"
+          },
+          {
+            "abundance": 3.403679427227888e-05,
+            "taxon": "Cyphellophoraceae"
+          },
+          {
+            "abundance": 2.793381674839315e-05,
+            "taxon": "Dictyosporiaceae"
+          },
+          {
+            "abundance": 2.6699919434123386e-05,
+            "taxon": "Sympoventuriaceae"
+          },
+          {
+            "abundance": 2.649822023232206e-05,
+            "taxon": "Ustilaginaceae"
+          },
+          {
+            "abundance": 2.5833291918868315e-05,
+            "taxon": "Microascaceae"
+          },
+          {
+            "abundance": 2.312883887987392e-05,
+            "taxon": "Minutisphaeraceae"
+          },
+          {
+            "abundance": 2.222096576007286e-05,
+            "taxon": "Debaryomycetaceae"
+          },
+          {
+            "abundance": 2.16911590300307e-05,
+            "taxon": "Capnodiaceae"
+          },
+          {
+            "abundance": 2.1573168836500236e-05,
+            "taxon": "Plectosphaerellaceae"
+          },
+          {
+            "abundance": 1.9605858135144046e-05,
+            "taxon": "Didymosphaeriaceae"
+          },
+          {
+            "abundance": 1.9151584793641673e-05,
+            "taxon": "Wiesneriomycetaceae"
+          },
+          {
+            "abundance": 1.7830568233712566e-05,
+            "taxon": "Teratosphaeriaceae"
+          },
+          {
+            "abundance": 1.7808860023673692e-05,
+            "taxon": "Cortinariaceae"
+          },
+          {
+            "abundance": 1.7237550634093048e-05,
+            "taxon": "Irpicaceae"
+          },
+          {
+            "abundance": 1.6741644267374633e-05,
+            "taxon": "Sordariomycetes_fam_Incertae_sedis"
+          },
+          {
+            "abundance": 1.5670388551622437e-05,
+            "taxon": "Chaetomiaceae"
+          },
+          {
+            "abundance": 1.5538940792479615e-05,
+            "taxon": "Cephalothecaceae"
+          },
+          {
+            "abundance": 1.3184423696328669e-05,
+            "taxon": "Ophiocordycipitaceae"
+          },
+          {
+            "abundance": 1.251156892714662e-05,
+            "taxon": "Sporidiobolaceae"
+          },
+          {
+            "abundance": 1.2193272923366502e-05,
+            "taxon": "Bionectriaceae"
+          },
+          {
+            "abundance": 9.657772261807495e-06,
+            "taxon": "Phaeosphaeriaceae"
+          },
+          {
+            "abundance": 9.220047264497724e-06,
+            "taxon": "Leucosporidiaceae"
+          },
+          {
+            "abundance": 7.602694299000327e-06,
+            "taxon": "Cordycipitaceae"
+          },
+          {
+            "abundance": 6.7058077212458324e-06,
+            "taxon": "Aspergillaceae"
+          },
+          {
+            "abundance": 6.441641950231813e-06,
+            "taxon": "Mycosphaerellaceae"
+          },
+          {
+            "abundance": 5.973434972044005e-06,
+            "taxon": "Entylomataceae"
+          },
+          {
+            "abundance": 5.816461641989585e-06,
+            "taxon": "Reticulascaceae"
+          },
+          {
+            "abundance": 5.364646176996666e-06,
+            "taxon": "Onygenaceae"
+          },
+          {
+            "abundance": 5.10617142822875e-06,
+            "taxon": "Trichocomaceae"
+          },
+          {
+            "abundance": 5.053330903243608e-06,
+            "taxon": "Cucurbitariaceae"
+          },
+          {
+            "abundance": 4.023484632747499e-06,
+            "taxon": "Tremellaceae"
+          },
+          {
+            "abundance": 3.7897275604872493e-06,
+            "taxon": "Strophariaceae"
+          },
+          {
+            "abundance": 3.4951530907194595e-06,
+            "taxon": "Glomerellaceae"
+          }
+        ],
+        "top10": [
+          {
+            "abundance": 0.34216776896415035,
+            "taxon": "Thelephoraceae"
+          },
+          {
+            "abundance": 0.250473698045616,
+            "taxon": "Russulaceae"
+          },
+          {
+            "abundance": 0.08291397257828688,
+            "taxon": "Hymenogastraceae"
+          },
+          {
+            "abundance": 0.0372781001260303,
+            "taxon": "Gloniaceae"
+          },
+          {
+            "abundance": 0.028957211276251553,
+            "taxon": "Hydnangiaceae"
+          },
+          {
+            "abundance": 0.02773007711898158,
+            "taxon": "Mycenaceae"
+          },
+          {
+            "abundance": 0.02225416576226232,
+            "taxon": "Auriculariaceae"
+          },
+          {
+            "abundance": 0.02179423750377353,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.02102347697570776,
+            "taxon": "Boletaceae"
+          },
+          {
+            "abundance": 0.02099555651668369,
+            "taxon": "Pezizaceae"
+          }
+        ]
+      },
+      "genus": {
+        "others": 0.18977870935770108,
+        "sample_count": 59,
+        "taxa": [
+          {
+            "abundance": 0.20648397688133666,
+            "taxon": "Tomentella"
+          },
+          {
+            "abundance": 0.1577826450671045,
+            "taxon": "Russula"
+          },
+          {
+            "abundance": 0.13041985506896595,
+            "taxon": "Thelephora"
+          },
+          {
+            "abundance": 0.09269105297851149,
+            "taxon": "Lactarius"
+          },
+          {
+            "abundance": 0.07085071970103757,
+            "taxon": "Hymenogaster"
+          },
+          {
+            "abundance": 0.0372781001260303,
+            "taxon": "Cenococcum"
+          },
+          {
+            "abundance": 0.035607554319338014,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.028957211276251553,
+            "taxon": "Laccaria"
+          },
+          {
+            "abundance": 0.027896009461460498,
+            "taxon": "Mycena"
+          },
+          {
+            "abundance": 0.02225416576226232,
+            "taxon": "Auricularia"
+          },
+          {
+            "abundance": 0.02102347697570776,
+            "taxon": "Hortiboletus"
+          },
+          {
+            "abundance": 0.01814466712705816,
+            "taxon": "Peziza"
+          },
+          {
+            "abundance": 0.017782659766530533,
+            "taxon": "Rattania"
+          },
+          {
+            "abundance": 0.0160540703277957,
+            "taxon": "Inocybe"
+          },
+          {
+            "abundance": 0.01432539426085772,
+            "taxon": "Mycoleptodiscus"
+          },
+          {
+            "abundance": 0.012403138111010842,
+            "taxon": "Hypochnicium"
+          },
+          {
+            "abundance": 0.011952165928093724,
+            "taxon": "Scleroderma"
+          },
+          {
+            "abundance": 0.0112087740036654,
+            "taxon": "Hebeloma"
+          },
+          {
+            "abundance": 0.009197790307966063,
+            "taxon": "Mortierella"
+          },
+          {
+            "abundance": 0.007737757610935656,
+            "taxon": "Linnemannia"
+          },
+          {
+            "abundance": 0.007064519463616669,
+            "taxon": "Amanita"
+          },
+          {
+            "abundance": 0.006548944088402437,
+            "taxon": "Clavulina"
+          },
+          {
+            "abundance": 0.006139066987706354,
+            "taxon": "Astraeus"
+          },
+          {
+            "abundance": 0.00470599806872929,
+            "taxon": "Melanconiella"
+          },
+          {
+            "abundance": 0.0025223573663134533,
+            "taxon": "Acremonium"
+          },
+          {
+            "abundance": 0.0023811775665030063,
+            "taxon": "Trechispora"
+          },
+          {
+            "abundance": 0.0022428501431663865,
+            "taxon": "Fusarium"
+          },
+          {
+            "abundance": 0.002046368515606055,
+            "taxon": "Scotopezia"
+          },
+          {
+            "abundance": 0.0016008157124128722,
+            "taxon": "Ceratobasidium"
+          },
+          {
+            "abundance": 0.0012861380872851262,
+            "taxon": "Funneliformis"
+          },
+          {
+            "abundance": 0.0011789571255131613,
+            "taxon": "Rhizoctonia"
+          },
+          {
+            "abundance": 0.001060263407656289,
+            "taxon": "Phytophthora"
+          },
+          {
+            "abundance": 0.0008882230758502289,
+            "taxon": "Solicoccozyma"
+          },
+          {
+            "abundance": 0.0008125843710635493,
+            "taxon": "Delicatula"
+          },
+          {
+            "abundance": 0.0008022870842228079,
+            "taxon": "Mycoarthris"
+          },
+          {
+            "abundance": 0.0007832076428512133,
+            "taxon": "Exophiala"
+          },
+          {
+            "abundance": 0.0007351407917030155,
+            "taxon": "Dactylonectria"
+          },
+          {
+            "abundance": 0.0007294832884414013,
+            "taxon": "Ilyonectria"
+          },
+          {
+            "abundance": 0.0007270502135191755,
+            "taxon": "Trichoderma"
+          },
+          {
+            "abundance": 0.0006787439042924467,
+            "taxon": "Roussoella"
+          },
+          {
+            "abundance": 0.0005868689816423496,
+            "taxon": "Podospora"
+          },
+          {
+            "abundance": 0.0005054061770067029,
+            "taxon": "Gliocladiopsis"
+          },
+          {
+            "abundance": 0.000493422978414222,
+            "taxon": "Cladophialophora"
+          },
+          {
+            "abundance": 0.0003973172973816939,
+            "taxon": "Tausonia"
+          },
+          {
+            "abundance": 0.0003067436159942622,
+            "taxon": "Volutella"
+          },
+          {
+            "abundance": 0.0002925997042128423,
+            "taxon": "Dendrosporium"
+          },
+          {
+            "abundance": 0.00022240966375031398,
+            "taxon": "Pezicula"
+          },
+          {
+            "abundance": 0.00020095060481477615,
+            "taxon": "Pseudaleuria"
+          },
+          {
+            "abundance": 0.00016940337479963487,
+            "taxon": "Ganoderma"
+          },
+          {
+            "abundance": 0.00015557473913290328,
+            "taxon": "Candida"
+          },
+          {
+            "abundance": 0.00012598417070271113,
+            "taxon": "Coprinellus"
+          },
+          {
+            "abundance": 0.00012105872635764433,
+            "taxon": "Dactylaria"
+          },
+          {
+            "abundance": 7.78831114941428e-05,
+            "taxon": "Trichomerium"
+          },
+          {
+            "abundance": 6.634283120605818e-05,
+            "taxon": "Glomus"
+          },
+          {
+            "abundance": 6.1434239139136e-05,
+            "taxon": "Castanediella"
+          },
+          {
+            "abundance": 5.571335557833601e-05,
+            "taxon": "Entoloma"
+          },
+          {
+            "abundance": 5.475475709329627e-05,
+            "taxon": "Xylaria"
+          },
+          {
+            "abundance": 5.22146717098191e-05,
+            "taxon": "Hymenoscyphus"
+          },
+          {
+            "abundance": 4.830804993077124e-05,
+            "taxon": "Metacordyceps"
+          },
+          {
+            "abundance": 4.4567349106779775e-05,
+            "taxon": "Pochonia"
+          },
+          {
+            "abundance": 3.715214188864057e-05,
+            "taxon": "Resinicium"
+          },
+          {
+            "abundance": 3.7035573741440825e-05,
+            "taxon": "Ramicandelaber"
+          },
+          {
+            "abundance": 3.42610180524664e-05,
+            "taxon": "Clitopilus"
+          },
+          {
+            "abundance": 3.4169163167124266e-05,
+            "taxon": "Phialemoniopsis"
+          },
+          {
+            "abundance": 3.403679427227888e-05,
+            "taxon": "Cyphellophora"
+          },
+          {
+            "abundance": 3.403087225845784e-05,
+            "taxon": "Metarhizium"
+          },
+          {
+            "abundance": 3.2615815467589964e-05,
+            "taxon": "Calonectria"
+          },
+          {
+            "abundance": 3.2420835113024474e-05,
+            "taxon": "Micropsalliota"
+          },
+          {
+            "abundance": 2.793381674839315e-05,
+            "taxon": "Dictyosporium"
+          },
+          {
+            "abundance": 2.6699919434123386e-05,
+            "taxon": "Ochroconis"
+          },
+          {
+            "abundance": 2.649822023232206e-05,
+            "taxon": "Moesziomyces"
+          },
+          {
+            "abundance": 2.60169787848222e-05,
+            "taxon": "Capronia"
+          },
+          {
+            "abundance": 2.5682296270847732e-05,
+            "taxon": "Helvellosebacina"
+          },
+          {
+            "abundance": 2.5549612796726908e-05,
+            "taxon": "Mariannaea"
+          },
+          {
+            "abundance": 2.4242299683589602e-05,
+            "taxon": "Pleotrichocladium"
+          },
+          {
+            "abundance": 2.345814831969187e-05,
+            "taxon": "Hydropus"
+          },
+          {
+            "abundance": 2.312883887987392e-05,
+            "taxon": "Minutisphaera"
+          },
+          {
+            "abundance": 2.222096576007286e-05,
+            "taxon": "Debaryomyces"
+          },
+          {
+            "abundance": 2.16911590300307e-05,
+            "taxon": "Leptoxyphium"
+          },
+          {
+            "abundance": 2.1573168836500236e-05,
+            "taxon": "Plectosphaerella"
+          },
+          {
+            "abundance": 2.1094144640917484e-05,
+            "taxon": "Cylindrocladiella"
+          },
+          {
+            "abundance": 2.0503250145596236e-05,
+            "taxon": "Dictyochaeta"
+          },
+          {
+            "abundance": 1.9605858135144046e-05,
+            "taxon": "Paraconiothyrium"
+          },
+          {
+            "abundance": 1.9151584793641673e-05,
+            "taxon": "Spissiomyces"
+          },
+          {
+            "abundance": 1.9007452716156896e-05,
+            "taxon": "Amaurodon"
+          },
+          {
+            "abundance": 1.8583253238899436e-05,
+            "taxon": "Gamsia"
+          },
+          {
+            "abundance": 1.7808860023673692e-05,
+            "taxon": "Cortinarius"
+          },
+          {
+            "abundance": 1.7237550634093048e-05,
+            "taxon": "Ceriporia"
+          },
+          {
+            "abundance": 1.6741644267374633e-05,
+            "taxon": "Distoseptispora"
+          },
+          {
+            "abundance": 1.6416134439903546e-05,
+            "taxon": "Codinaeopsis"
+          },
+          {
+            "abundance": 1.579635054744369e-05,
+            "taxon": "Phoma"
+          },
+          {
+            "abundance": 1.5538940792479615e-05,
+            "taxon": "Cephalotheca"
+          },
+          {
+            "abundance": 1.475277698674083e-05,
+            "taxon": "Agaricus"
+          },
+          {
+            "abundance": 1.449080620537733e-05,
+            "taxon": "Sebacina"
+          },
+          {
+            "abundance": 1.4305723138657774e-05,
+            "taxon": "Leucoagaricus"
+          },
+          {
+            "abundance": 1.3807083600965067e-05,
+            "taxon": "Devriesia"
+          },
+          {
+            "abundance": 1.3184423696328669e-05,
+            "taxon": "Ophiocordyceps"
+          },
+          {
+            "abundance": 1.251156892714662e-05,
+            "taxon": "Rhodotorula"
+          },
+          {
+            "abundance": 1.2193272923366502e-05,
+            "taxon": "Clonostachys"
+          },
+          {
+            "abundance": 9.220047264497724e-06,
+            "taxon": "Leucosporidium"
+          },
+          {
+            "abundance": 7.74771495441077e-06,
+            "taxon": "Subulispora"
+          },
+          {
+            "abundance": 7.602694299000327e-06,
+            "taxon": "Beauveria"
+          },
+          {
+            "abundance": 7.250038679968876e-06,
+            "taxon": "Pseudallescheria"
+          },
+          {
+            "abundance": 6.7058077212458324e-06,
+            "taxon": "Aspergillus"
+          },
+          {
+            "abundance": 6.435312098458907e-06,
+            "taxon": "Phialophora"
+          },
+          {
+            "abundance": 5.973434972044005e-06,
+            "taxon": "Entyloma"
+          },
+          {
+            "abundance": 5.816461641989585e-06,
+            "taxon": "Pseudoacrodictys"
+          },
+          {
+            "abundance": 5.5827724401276116e-06,
+            "taxon": "Hyaloscypha"
+          },
+          {
+            "abundance": 5.364646176996666e-06,
+            "taxon": "Mallochia"
+          },
+          {
+            "abundance": 5.10617142822875e-06,
+            "taxon": "Talaromyces"
+          },
+          {
+            "abundance": 5.053330903243608e-06,
+            "taxon": "Pyrenochaeta"
+          },
+          {
+            "abundance": 4.023484632747499e-06,
+            "taxon": "Cryptococcus"
+          },
+          {
+            "abundance": 3.7897275604872493e-06,
+            "taxon": "Galerina"
+          },
+          {
+            "abundance": 3.4951530907194595e-06,
+            "taxon": "Colletotrichum"
+          },
+          {
+            "abundance": 3.364517300094282e-06,
+            "taxon": "Farlowiella"
+          }
+        ],
+        "top10": [
+          {
+            "abundance": 0.20648397688133666,
+            "taxon": "Tomentella"
+          },
+          {
+            "abundance": 0.1577826450671045,
+            "taxon": "Russula"
+          },
+          {
+            "abundance": 0.13041985506896595,
+            "taxon": "Thelephora"
+          },
+          {
+            "abundance": 0.09269105297851149,
+            "taxon": "Lactarius"
+          },
+          {
+            "abundance": 0.07085071970103757,
+            "taxon": "Hymenogaster"
+          },
+          {
+            "abundance": 0.0372781001260303,
+            "taxon": "Cenococcum"
+          },
+          {
+            "abundance": 0.035607554319338014,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.028957211276251553,
+            "taxon": "Laccaria"
+          },
+          {
+            "abundance": 0.027896009461460498,
+            "taxon": "Mycena"
+          },
+          {
+            "abundance": 0.02225416576226232,
+            "taxon": "Auricularia"
+          }
+        ]
+      },
+      "order": {
+        "others": 0.06214355263583716,
+        "sample_count": 59,
+        "taxa": [
+          {
+            "abundance": 0.34216776896415035,
+            "taxon": "Thelephorales"
+          },
+          {
+            "abundance": 0.2504786156379449,
+            "taxon": "Russulales"
+          },
+          {
+            "abundance": 0.17473370134020086,
+            "taxon": "Agaricales"
+          },
+          {
+            "abundance": 0.03911470989150784,
+            "taxon": "Boletales"
+          },
+          {
+            "abundance": 0.0372781001260303,
+            "taxon": "Mytilinidales"
+          },
+          {
+            "abundance": 0.022258132528008415,
+            "taxon": "Auriculariales"
+          },
+          {
+            "abundance": 0.021260882875622427,
+            "taxon": "Pezizales"
+          },
+          {
+            "abundance": 0.01919039478522867,
+            "taxon": "Chaetosphaeriales"
+          },
+          {
+            "abundance": 0.017048746954611168,
+            "taxon": "Mortierellales"
+          },
+          {
+            "abundance": 0.01432539426085772,
+            "taxon": "Magnaporthales"
+          },
+          {
+            "abundance": 0.012605112335059765,
+            "taxon": "Polyporales"
+          },
+          {
+            "abundance": 0.010720226566495007,
+            "taxon": "Cantharellales"
+          },
+          {
+            "abundance": 0.008663049221371117,
+            "taxon": "Hypocreales"
+          },
+          {
+            "abundance": 0.00805559588281494,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.00470599806872929,
+            "taxon": "Diaporthales"
+          },
+          {
+            "abundance": 0.0033104924675671984,
+            "taxon": "Chaetothyriales"
+          },
+          {
+            "abundance": 0.0033027433015489667,
+            "taxon": "Helotiales"
+          },
+          {
+            "abundance": 0.002389959871108125,
+            "taxon": "Trechisporales"
+          },
+          {
+            "abundance": 0.0016465027431798143,
+            "taxon": "Glomerales"
+          },
+          {
+            "abundance": 0.0014617039271282003,
+            "taxon": "Pleosporales"
+          },
+          {
+            "abundance": 0.001060263407656289,
+            "taxon": "Peronosporales"
+          },
+          {
+            "abundance": 0.0009658081935604824,
+            "taxon": "Sordariales"
+          },
+          {
+            "abundance": 0.0008882230758502289,
+            "taxon": "Filobasidiales"
+          },
+          {
+            "abundance": 0.00043697166174621173,
+            "taxon": "Sebacinales"
+          },
+          {
+            "abundance": 0.0003973172973816939,
+            "taxon": "Cystofilobasidiales"
+          },
+          {
+            "abundance": 0.0002696176697890853,
+            "taxon": "Xylariales"
+          },
+          {
+            "abundance": 0.00020795625082354512,
+            "taxon": "Saccharomycetales"
+          },
+          {
+            "abundance": 0.00018642055606833916,
+            "taxon": "GS11"
+          },
+          {
+            "abundance": 0.0001858766843188041,
+            "taxon": "Orbiliales"
+          },
+          {
+            "abundance": 0.00017890045443452773,
+            "taxon": "Capnodiales"
+          },
+          {
+            "abundance": 0.00010025828735614616,
+            "taxon": "Corticiales"
+          },
+          {
+            "abundance": 6.548516552650984e-05,
+            "taxon": "Venturiales"
+          },
+          {
+            "abundance": 4.388906939439292e-05,
+            "taxon": "Thelebolales"
+          },
+          {
+            "abundance": 3.715214188864057e-05,
+            "taxon": "Hymenochaetales"
+          },
+          {
+            "abundance": 3.7035573741440825e-05,
+            "taxon": "Kickxellales"
+          },
+          {
+            "abundance": 3.088478356920928e-05,
+            "taxon": "Glomerellales"
+          },
+          {
+            "abundance": 2.649822023232206e-05,
+            "taxon": "Ustilaginales"
+          },
+          {
+            "abundance": 2.5833291918868315e-05,
+            "taxon": "Microascales"
+          },
+          {
+            "abundance": 2.312883887987392e-05,
+            "taxon": "Minutisphaerales"
+          },
+          {
+            "abundance": 1.9151584793641673e-05,
+            "taxon": "Tubeufiales"
+          },
+          {
+            "abundance": 1.6741644267374633e-05,
+            "taxon": "Sordariomycetes_ord_Incertae_sedis"
+          },
+          {
+            "abundance": 1.4227458083842759e-05,
+            "taxon": "Leucosporidiales"
+          },
+          {
+            "abundance": 1.4112533340860018e-05,
+            "taxon": "Myrmecridiales"
+          },
+          {
+            "abundance": 1.251156892714662e-05,
+            "taxon": "Sporidiobolales"
+          },
+          {
+            "abundance": 1.1811979149474583e-05,
+            "taxon": "Eurotiales"
+          },
+          {
+            "abundance": 1.0729292353993331e-05,
+            "taxon": "GS19"
+          },
+          {
+            "abundance": 5.973434972044005e-06,
+            "taxon": "Entylomatales"
+          },
+          {
+            "abundance": 5.364646176996666e-06,
+            "taxon": "Onygenales"
+          },
+          {
+            "abundance": 4.023484632747499e-06,
+            "taxon": "Tremellales"
+          }
+        ],
+        "top10": [
+          {
+            "abundance": 0.34216776896415035,
+            "taxon": "Thelephorales"
+          },
+          {
+            "abundance": 0.2504786156379449,
+            "taxon": "Russulales"
+          },
+          {
+            "abundance": 0.17473370134020086,
+            "taxon": "Agaricales"
+          },
+          {
+            "abundance": 0.03911470989150784,
+            "taxon": "Boletales"
+          },
+          {
+            "abundance": 0.0372781001260303,
+            "taxon": "Mytilinidales"
+          },
+          {
+            "abundance": 0.022258132528008415,
+            "taxon": "Auriculariales"
+          },
+          {
+            "abundance": 0.021260882875622427,
+            "taxon": "Pezizales"
+          },
+          {
+            "abundance": 0.01919039478522867,
+            "taxon": "Chaetosphaeriales"
+          },
+          {
+            "abundance": 0.017048746954611168,
+            "taxon": "Mortierellales"
+          },
+          {
+            "abundance": 0.01432539426085772,
+            "taxon": "Magnaporthales"
+          }
+        ]
+      },
+      "phylum": {
+        "others": 0,
+        "sample_count": 59,
+        "taxa": [
+          {
+            "abundance": 0.8577452082839156,
+            "taxon": "Basidiomycota"
+          },
+          {
+            "abundance": 0.11739692344785847,
+            "taxon": "Ascomycota"
+          },
+          {
+            "abundance": 0.017381618379914816,
+            "taxon": "Mortierellomycota"
+          },
+          {
+            "abundance": 0.0058214364025942576,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.001060263407656289,
+            "taxon": "Oomycota"
+          },
+          {
+            "abundance": 0.00036036465589468764,
+            "taxon": "Glomeromycota"
+          },
+          {
+            "abundance": 0.00018642055606833916,
+            "taxon": "Rozellomycota"
+          },
+          {
+            "abundance": 4.776486609543415e-05,
+            "taxon": "Kickxellomycota"
+          }
+        ],
+        "top10": [
+          {
+            "abundance": 0.8577452082839156,
+            "taxon": "Basidiomycota"
+          },
+          {
+            "abundance": 0.11739692344785847,
+            "taxon": "Ascomycota"
+          },
+          {
+            "abundance": 0.017381618379914816,
+            "taxon": "Mortierellomycota"
+          },
+          {
+            "abundance": 0.0058214364025942576,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.001060263407656289,
+            "taxon": "Oomycota"
+          },
+          {
+            "abundance": 0.00036036465589468764,
+            "taxon": "Glomeromycota"
+          },
+          {
+            "abundance": 0.00018642055606833916,
+            "taxon": "Rozellomycota"
+          },
+          {
+            "abundance": 4.776486609543415e-05,
+            "taxon": "Kickxellomycota"
+          }
+        ]
+      },
+      "species": {
+        "others": 0.010453340690643641,
+        "sample_count": 59,
+        "taxa": [
+          {
+            "abundance": 0.7478703187441592,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.0706302029493309,
+            "taxon": "Russula_recondita_SH1528312.08FU"
+          },
+          {
+            "abundance": 0.06783513774016146,
+            "taxon": "Lactarius_kesiyae_SH1632892.08FU"
+          },
+          {
+            "abundance": 0.03726046897396985,
+            "taxon": "Cenococcum_geophilum_SH1639591.08FU"
+          },
+          {
+            "abundance": 0.024855915238350023,
+            "taxon": "Lactarius_tangerinus_SH1632922.08FU"
+          },
+          {
+            "abundance": 0.01497386932687291,
+            "taxon": "Russula_violeipes_SH1527633.08FU"
+          },
+          {
+            "abundance": 0.012781083334826344,
+            "taxon": "Mycoleptodiscus_terrestris_SH1562622.08FU"
+          },
+          {
+            "abundance": 0.007064519463616669,
+            "taxon": "Amanita_griseofolia_SH1611317.08FU"
+          },
+          {
+            "abundance": 0.0038196799150350094,
+            "taxon": "Mortierella_zonata_SH1557074.08FU"
+          },
+          {
+            "abundance": 0.0024554636230315063,
+            "taxon": "Acremonium_nepalense_SH1644391.08FU"
+          },
+          {
+            "abundance": 0.001438233090998328,
+            "taxon": "Mortierella_exigua_SH1557028.08FU"
+          },
+          {
+            "abundance": 0.0008022870842228079,
+            "taxon": "Mycoarthris_corallina_SH1522938.08FU"
+          },
+          {
+            "abundance": 0.0007960649975552833,
+            "taxon": "Delicatula_integrella_SH1567106.08FU"
+          },
+          {
+            "abundance": 0.0007351407917030155,
+            "taxon": "Dactylonectria_anthuriicola_SH1546329.08FU"
+          },
+          {
+            "abundance": 0.0006787439042924467,
+            "taxon": "Roussoella_solani_SH1637047.08FU"
+          },
+          {
+            "abundance": 0.0006633701597342734,
+            "taxon": "Peziza_ostracoderma_SH1630803.08FU"
+          },
+          {
+            "abundance": 0.0006119723383407982,
+            "taxon": "Solicoccozyma_terricola_SH1649268.08FU"
+          },
+          {
+            "abundance": 0.0005054061770067029,
+            "taxon": "Gliocladiopsis_peggii_SH1919123.08FU"
+          },
+          {
+            "abundance": 0.0004612707030553042,
+            "taxon": "Cladophialophora_chaetospira_SH1529584.08FU"
+          },
+          {
+            "abundance": 0.0004477909631127342,
+            "taxon": "Ilyonectria_mors-panacis_SH1546325.08FU"
+          },
+          {
+            "abundance": 0.0003973172973816939,
+            "taxon": "Tausonia_pullulans_SH1650607.08FU"
+          },
+          {
+            "abundance": 0.00029477983007196744,
+            "taxon": "Trichoderma_virens_SH1187918.08FU"
+          },
+          {
+            "abundance": 0.0002925997042128423,
+            "taxon": "Dendrosporium_lobatum_SH1648728.08FU"
+          },
+          {
+            "abundance": 0.0002762507375094306,
+            "taxon": "Solicoccozyma_terrea_SH1649269.08FU"
+          },
+          {
+            "abundance": 0.0002654984413554328,
+            "taxon": "Trichoderma_hamatum_SH1568784.08FU"
+          },
+          {
+            "abundance": 0.00022240966375031398,
+            "taxon": "Pezicula_radicicola_SH2169991.08FU"
+          },
+          {
+            "abundance": 0.00018369574754493047,
+            "taxon": "Ilyonectria_liriodendri_SH1546340.08FU"
+          },
+          {
+            "abundance": 0.00016940337479963487,
+            "taxon": "Ganoderma_australe_SH1555690.08FU"
+          },
+          {
+            "abundance": 0.00015557473913290328,
+            "taxon": "Candida_albicans_SH1570384.08FU"
+          },
+          {
+            "abundance": 0.00012105872635764433,
+            "taxon": "Dactylaria_acaciae_SH1585532.08FU"
+          },
+          {
+            "abundance": 7.78831114941428e-05,
+            "taxon": "Trichomerium_dioscoreae_SH1185708.08FU"
+          },
+          {
+            "abundance": 6.1434239139136e-05,
+            "taxon": "Castanediella_malaysiana_SH1733315.08FU"
+          },
+          {
+            "abundance": 5.49012097417728e-05,
+            "taxon": "Mortierella_alpina_SH1650283.08FU"
+          },
+          {
+            "abundance": 5.22146717098191e-05,
+            "taxon": "Hymenoscyphus_serotinus_SH1564462.08FU"
+          },
+          {
+            "abundance": 4.6393985923031714e-05,
+            "taxon": "Trichoderma_spirale_SH1567965.08FU"
+          },
+          {
+            "abundance": 4.03780374577764e-05,
+            "taxon": "Ilyonectria_robusta_SH1546327.08FU"
+          },
+          {
+            "abundance": 3.4169163167124266e-05,
+            "taxon": "Phialemoniopsis_pluriloculosa_SH1541595.08FU"
+          },
+          {
+            "abundance": 3.403679427227888e-05,
+            "taxon": "Cyphellophora_gamsii_SH1636090.08FU"
+          },
+          {
+            "abundance": 3.403087225845784e-05,
+            "taxon": "Metarhizium_flavoviride_SH1552457.08FU"
+          },
+          {
+            "abundance": 3.383978121789861e-05,
+            "taxon": "Volutella_ciliata_SH1561539.08FU"
+          },
+          {
+            "abundance": 3.2615815467589964e-05,
+            "taxon": "Calonectria_blephiliae_SH2456108.08FU"
+          },
+          {
+            "abundance": 3.2420835113024474e-05,
+            "taxon": "Micropsalliota_pseudoarginea_SH1547442.08FU"
+          },
+          {
+            "abundance": 2.793381674839315e-05,
+            "taxon": "Dictyosporium_heptasporum_SH1515607.08FU"
+          },
+          {
+            "abundance": 2.649822023232206e-05,
+            "taxon": "Moesziomyces_aphidis_SH1509407.08FU"
+          },
+          {
+            "abundance": 2.60169787848222e-05,
+            "taxon": "Capronia_pilosella_SH1529621.08FU"
+          },
+          {
+            "abundance": 2.4853815501662636e-05,
+            "taxon": "Trichoderma_lixii_SH1738437.08FU"
+          },
+          {
+            "abundance": 2.4242299683589602e-05,
+            "taxon": "Pleotrichocladium_opacum_SH2564572.08FU"
+          },
+          {
+            "abundance": 2.312883887987392e-05,
+            "taxon": "Minutisphaera_aspera_SH1650774.08FU"
+          },
+          {
+            "abundance": 2.16911590300307e-05,
+            "taxon": "Leptoxyphium_glochidion_SH1714997.08FU"
+          },
+          {
+            "abundance": 2.1573168836500236e-05,
+            "taxon": "Plectosphaerella_niemeijerarum_SH2097256.08FU"
+          },
+          {
+            "abundance": 1.9605858135144046e-05,
+            "taxon": "Paraconiothyrium_archidendri_SH1525457.08FU"
+          },
+          {
+            "abundance": 1.844067274673401e-05,
+            "taxon": "Ochroconis_cordanae_SH1551238.08FU"
+          },
+          {
+            "abundance": 1.7237550634093048e-05,
+            "taxon": "Ceriporia_lacerata_SH1573567.08FU"
+          },
+          {
+            "abundance": 1.6741644267374633e-05,
+            "taxon": "Distoseptispora_tectonigena_SH1144189.08FU"
+          },
+          {
+            "abundance": 1.6416134439903546e-05,
+            "taxon": "Codinaeopsis_gonytrichoides_SH1153715.08FU"
+          },
+          {
+            "abundance": 1.4820320442733572e-05,
+            "taxon": "Mariannaea_samuelsii_SH1506677.08FU"
+          },
+          {
+            "abundance": 1.386627315592718e-05,
+            "taxon": "Cenococcum_geophilum_SH1639625.08FU"
+          },
+          {
+            "abundance": 1.3184423696328669e-05,
+            "taxon": "Ophiocordyceps_sobolifera_SH1648303.08FU"
+          },
+          {
+            "abundance": 1.251156892714662e-05,
+            "taxon": "Rhodotorula_paludigena_SH1558731.08FU"
+          },
+          {
+            "abundance": 1.0729292353993331e-05,
+            "taxon": "Mariannaea_superimposita_SH1506686.08FU"
+          },
+          {
+            "abundance": 9.220047264497724e-06,
+            "taxon": "Leucosporidium_intermedium_SH1651380.08FU"
+          },
+          {
+            "abundance": 7.602694299000327e-06,
+            "taxon": "Beauveria_bassiana_SH1183149.08FU"
+          },
+          {
+            "abundance": 6.8845512934465595e-06,
+            "taxon": "Trichoderma_turrialbense_SH1567969.08FU"
+          },
+          {
+            "abundance": 6.435312098458907e-06,
+            "taxon": "Phialophora_geniculata_SH1644419.08FU"
+          },
+          {
+            "abundance": 5.973434972044005e-06,
+            "taxon": "Entyloma_gaillardianum_SH1516874.08FU"
+          },
+          {
+            "abundance": 5.816461641989585e-06,
+            "taxon": "Pseudoacrodictys_balansae_SH1176729.08FU"
+          },
+          {
+            "abundance": 5.364646176996666e-06,
+            "taxon": "Mallochia_reticulata_SH1549397.08FU"
+          },
+          {
+            "abundance": 3.364517300094282e-06,
+            "taxon": "Farlowiella_carmichaeliana_SH1654539.08FU"
+          }
+        ],
+        "top10": [
+          {
+            "abundance": 0.7478703187441592,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.0706302029493309,
+            "taxon": "Russula_recondita_SH1528312.08FU"
+          },
+          {
+            "abundance": 0.06783513774016146,
+            "taxon": "Lactarius_kesiyae_SH1632892.08FU"
+          },
+          {
+            "abundance": 0.03726046897396985,
+            "taxon": "Cenococcum_geophilum_SH1639591.08FU"
+          },
+          {
+            "abundance": 0.024855915238350023,
+            "taxon": "Lactarius_tangerinus_SH1632922.08FU"
+          },
+          {
+            "abundance": 0.01497386932687291,
+            "taxon": "Russula_violeipes_SH1527633.08FU"
+          },
+          {
+            "abundance": 0.012781083334826344,
+            "taxon": "Mycoleptodiscus_terrestris_SH1562622.08FU"
+          },
+          {
+            "abundance": 0.007064519463616669,
+            "taxon": "Amanita_griseofolia_SH1611317.08FU"
+          },
+          {
+            "abundance": 0.0038196799150350094,
+            "taxon": "Mortierella_zonata_SH1557074.08FU"
+          },
+          {
+            "abundance": 0.0024554636230315063,
+            "taxon": "Acremonium_nepalense_SH1644391.08FU"
+          }
+        ]
+      }
+    }
+  },
+  "species_id": "SP004"
+}

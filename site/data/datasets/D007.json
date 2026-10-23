@@ -1,0 +1,1538 @@
+{
+  "dataset_id": "D007",
+  "groups": {
+    "all": {
+      "class": {
+        "others": 0,
+        "sample_count": 34,
+        "taxa": [
+          {
+            "abundance": 0.9520783750269947,
+            "taxon": "Glomeromycetes"
+          },
+          {
+            "abundance": 0.04509603785282334,
+            "taxon": "Paraglomeromycetes"
+          },
+          {
+            "abundance": 0.0027206535247925458,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.00010493359537573848,
+            "taxon": "Archaeosporomycetes"
+          }
+        ],
+        "top10": [
+          {
+            "abundance": 0.9520783750269947,
+            "taxon": "Glomeromycetes"
+          },
+          {
+            "abundance": 0.04509603785282334,
+            "taxon": "Paraglomeromycetes"
+          },
+          {
+            "abundance": 0.0027206535247925458,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.00010493359537573848,
+            "taxon": "Archaeosporomycetes"
+          }
+        ]
+      },
+      "family": {
+        "others": 0,
+        "sample_count": 34,
+        "taxa": [
+          {
+            "abundance": 0.92122815764443,
+            "taxon": "Glomeraceae"
+          },
+          {
+            "abundance": 0.04509603785282334,
+            "taxon": "Paraglomeraceae"
+          },
+          {
+            "abundance": 0.024094502901079465,
+            "taxon": "Acaulosporaceae"
+          },
+          {
+            "abundance": 0.003942568659646255,
+            "taxon": "Claroideoglomeraceae"
+          },
+          {
+            "abundance": 0.00338821620295148,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.001963238655996218,
+            "taxon": "Gigasporaceae"
+          },
+          {
+            "abundance": 0.00022650520251273827,
+            "taxon": "Diversisporaceae"
+          },
+          {
+            "abundance": 6.077288055394368e-05,
+            "taxon": "Archaeosporaceae"
+          }
+        ],
+        "top10": [
+          {
+            "abundance": 0.92122815764443,
+            "taxon": "Glomeraceae"
+          },
+          {
+            "abundance": 0.04509603785282334,
+            "taxon": "Paraglomeraceae"
+          },
+          {
+            "abundance": 0.024094502901079465,
+            "taxon": "Acaulosporaceae"
+          },
+          {
+            "abundance": 0.003942568659646255,
+            "taxon": "Claroideoglomeraceae"
+          },
+          {
+            "abundance": 0.00338821620295148,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.001963238655996218,
+            "taxon": "Gigasporaceae"
+          },
+          {
+            "abundance": 0.00022650520251273827,
+            "taxon": "Diversisporaceae"
+          },
+          {
+            "abundance": 6.077288055394368e-05,
+            "taxon": "Archaeosporaceae"
+          }
+        ]
+      },
+      "genus": {
+        "others": 0,
+        "sample_count": 34,
+        "taxa": [
+          {
+            "abundance": 0.92122815764443,
+            "taxon": "Glomus"
+          },
+          {
+            "abundance": 0.04509603785282334,
+            "taxon": "Paraglomus"
+          },
+          {
+            "abundance": 0.024094502901079465,
+            "taxon": "Acaulospora"
+          },
+          {
+            "abundance": 0.003942568659646255,
+            "taxon": "Claroideoglomus"
+          },
+          {
+            "abundance": 0.003502464152364375,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.0016830242535157123,
+            "taxon": "Gigaspora"
+          },
+          {
+            "abundance": 0.00022650520251273827,
+            "taxon": "Diversispora"
+          },
+          {
+            "abundance": 0.00016596645306761048,
+            "taxon": "Scutellospora"
+          },
+          {
+            "abundance": 6.077288055394368e-05,
+            "taxon": "Archaeospora"
+          }
+        ],
+        "top10": [
+          {
+            "abundance": 0.92122815764443,
+            "taxon": "Glomus"
+          },
+          {
+            "abundance": 0.04509603785282334,
+            "taxon": "Paraglomus"
+          },
+          {
+            "abundance": 0.024094502901079465,
+            "taxon": "Acaulospora"
+          },
+          {
+            "abundance": 0.003942568659646255,
+            "taxon": "Claroideoglomus"
+          },
+          {
+            "abundance": 0.003502464152364375,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.0016830242535157123,
+            "taxon": "Gigaspora"
+          },
+          {
+            "abundance": 0.00022650520251273827,
+            "taxon": "Diversispora"
+          },
+          {
+            "abundance": 0.00016596645306761048,
+            "taxon": "Scutellospora"
+          },
+          {
+            "abundance": 6.077288055394368e-05,
+            "taxon": "Archaeospora"
+          }
+        ]
+      },
+      "order": {
+        "others": 0,
+        "sample_count": 34,
+        "taxa": [
+          {
+            "abundance": 0.9255874325241433,
+            "taxon": "Glomerales"
+          },
+          {
+            "abundance": 0.04509603785282334,
+            "taxon": "Paraglomerales"
+          },
+          {
+            "abundance": 0.02628424675958843,
+            "taxon": "Diversisporales"
+          },
+          {
+            "abundance": 0.0029273492680606623,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.00010493359537573848,
+            "taxon": "Archaeosporales"
+          }
+        ],
+        "top10": [
+          {
+            "abundance": 0.9255874325241433,
+            "taxon": "Glomerales"
+          },
+          {
+            "abundance": 0.04509603785282334,
+            "taxon": "Paraglomerales"
+          },
+          {
+            "abundance": 0.02628424675958843,
+            "taxon": "Diversisporales"
+          },
+          {
+            "abundance": 0.0029273492680606623,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.00010493359537573848,
+            "taxon": "Archaeosporales"
+          }
+        ]
+      },
+      "phylum": {
+        "others": 0,
+        "sample_count": 34,
+        "taxa": [
+          {
+            "abundance": 0.9999999999999761,
+            "taxon": "Mucoromycota"
+          }
+        ],
+        "top10": [
+          {
+            "abundance": 0.9999999999999761,
+            "taxon": "Mucoromycota"
+          }
+        ]
+      },
+      "species": {
+        "others": 0.2142231165519645,
+        "sample_count": 34,
+        "taxa": [
+          {
+            "abundance": 0.32649169967569835,
+            "taxon": "VTX00166"
+          },
+          {
+            "abundance": 0.13940891926802157,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.06304582267327595,
+            "taxon": "VTX00124"
+          },
+          {
+            "abundance": 0.061856408943236574,
+            "taxon": "VTX00080"
+          },
+          {
+            "abundance": 0.04080731518863728,
+            "taxon": "VTX00224"
+          },
+          {
+            "abundance": 0.03582319821068478,
+            "taxon": "VTX00310"
+          },
+          {
+            "abundance": 0.033220008437175756,
+            "taxon": "VTX00291"
+          },
+          {
+            "abundance": 0.032476582444677014,
+            "taxon": "VTX00308"
+          },
+          {
+            "abundance": 0.0273651912916293,
+            "taxon": "VTX00222"
+          },
+          {
+            "abundance": 0.025281737314996954,
+            "taxon": "VTX00219"
+          },
+          {
+            "abundance": 0.022272814354445586,
+            "taxon": "VTX00024"
+          },
+          {
+            "abundance": 0.022160326236912595,
+            "taxon": "VTX00383"
+          },
+          {
+            "abundance": 0.021892141335489095,
+            "taxon": "VTX00126"
+          },
+          {
+            "abundance": 0.02153562257556674,
+            "taxon": "VTX00135"
+          },
+          {
+            "abundance": 0.019044181932796927,
+            "taxon": "VTX00122"
+          },
+          {
+            "abundance": 0.012298371677183957,
+            "taxon": "VTX00342"
+          },
+          {
+            "abundance": 0.01073821970466133,
+            "taxon": "VTX00096"
+          },
+          {
+            "abundance": 0.00974053059686764,
+            "taxon": "VTX00259"
+          },
+          {
+            "abundance": 0.009208546478971463,
+            "taxon": "VTX00270"
+          },
+          {
+            "abundance": 0.008291513666885754,
+            "taxon": "VTX00113"
+          },
+          {
+            "abundance": 0.007305835279618339,
+            "taxon": "VTX00125"
+          },
+          {
+            "abundance": 0.007054361403427987,
+            "taxon": "VTX00069"
+          },
+          {
+            "abundance": 0.0069508641681939745,
+            "taxon": "VTX00092"
+          },
+          {
+            "abundance": 0.003501079360538003,
+            "taxon": "VTX00214"
+          },
+          {
+            "abundance": 0.002903330909543759,
+            "taxon": "VTX00064"
+          },
+          {
+            "abundance": 0.002872586446907237,
+            "taxon": "VTX00247"
+          },
+          {
+            "abundance": 0.0026583957835199508,
+            "taxon": "VTX00253"
+          },
+          {
+            "abundance": 0.0022546105259635177,
+            "taxon": "VTX00348"
+          },
+          {
+            "abundance": 0.0021224906906447006,
+            "taxon": "VTX00057"
+          },
+          {
+            "abundance": 0.0020778316142875115,
+            "taxon": "VTX00074"
+          },
+          {
+            "abundance": 0.0016830242535157123,
+            "taxon": "VTX00039"
+          },
+          {
+            "abundance": 0.0015196887147743855,
+            "taxon": "VTX00159"
+          },
+          {
+            "abundance": 0.0014968392255963238,
+            "taxon": "VTX00083"
+          },
+          {
+            "abundance": 0.0014106542115875508,
+            "taxon": "VTX00186"
+          },
+          {
+            "abundance": 0.0012322929892922847,
+            "taxon": "VTX00115"
+          },
+          {
+            "abundance": 0.0009631631026186906,
+            "taxon": "VTX00326"
+          },
+          {
+            "abundance": 0.0009002575979942636,
+            "taxon": "VTX00076"
+          },
+          {
+            "abundance": 0.0008695947728775504,
+            "taxon": "VTX00026"
+          },
+          {
+            "abundance": 0.0005717018986594908,
+            "taxon": "VTX00281"
+          },
+          {
+            "abundance": 0.0005595538095067689,
+            "taxon": "VTX00370"
+          },
+          {
+            "abundance": 0.00047925321939634,
+            "taxon": "VTX00093"
+          },
+          {
+            "abundance": 0.00043058493491480185,
+            "taxon": "VTX00369"
+          },
+          {
+            "abundance": 0.0004033096054585864,
+            "taxon": "VTX00072"
+          },
+          {
+            "abundance": 0.00036327901482596445,
+            "taxon": "VTX00056"
+          },
+          {
+            "abundance": 0.0002944482702544947,
+            "taxon": "VTX00213"
+          },
+          {
+            "abundance": 0.00028046326387689446,
+            "taxon": "VTX00230"
+          },
+          {
+            "abundance": 0.0002697105609819193,
+            "taxon": "VTX00082"
+          },
+          {
+            "abundance": 0.00026913201449977844,
+            "taxon": "VTX00155"
+          },
+          {
+            "abundance": 0.0002431507463636525,
+            "taxon": "VTX00344"
+          },
+          {
+            "abundance": 0.0002102348230099216,
+            "taxon": "VTX00358"
+          },
+          {
+            "abundance": 0.00020724011144042267,
+            "taxon": "VTX00156"
+          },
+          {
+            "abundance": 0.00019697604529010415,
+            "taxon": "VTX00130"
+          },
+          {
+            "abundance": 0.00019487585766023833,
+            "taxon": "VTX00349"
+          },
+          {
+            "abundance": 0.0001728757164962779,
+            "taxon": "VTX00279"
+          },
+          {
+            "abundance": 0.00016139096714162338,
+            "taxon": "VTX00199"
+          },
+          {
+            "abundance": 0.0001570103188162325,
+            "taxon": "VTX00193"
+          },
+          {
+            "abundance": 0.00014701279539587497,
+            "taxon": "VTX00212"
+          },
+          {
+            "abundance": 0.00012301051049407478,
+            "taxon": "VTX00295"
+          },
+          {
+            "abundance": 0.00011982544252898841,
+            "taxon": "VTX00209"
+          },
+          {
+            "abundance": 0.0001140645790886205,
+            "taxon": "VTX00352"
+          },
+          {
+            "abundance": 0.00010239819362597443,
+            "taxon": "VTX00202"
+          },
+          {
+            "abundance": 9.423740319238047e-05,
+            "taxon": "VTX00030"
+          },
+          {
+            "abundance": 8.828257051248271e-05,
+            "taxon": "VTX00322"
+          },
+          {
+            "abundance": 8.758985777961956e-05,
+            "taxon": "VTX00049"
+          },
+          {
+            "abundance": 8.73939447782407e-05,
+            "taxon": "VTX00021"
+          },
+          {
+            "abundance": 8.147582226100301e-05,
+            "taxon": "VTX00304"
+          },
+          {
+            "abundance": 6.173851978291822e-05,
+            "taxon": "VTX00225"
+          },
+          {
+            "abundance": 6.0468950580779304e-05,
+            "taxon": "VTX00445"
+          },
+          {
+            "abundance": 5.8059173958668455e-05,
+            "taxon": "VTX00334"
+          },
+          {
+            "abundance": 4.7799880125963145e-05,
+            "taxon": "VTX00013"
+          },
+          {
+            "abundance": 4.489731245511659e-05,
+            "taxon": "VTX00393"
+          },
+          {
+            "abundance": 4.141535434322143e-05,
+            "taxon": "VTX00246"
+          },
+          {
+            "abundance": 3.854612882361163e-05,
+            "taxon": "VTX00371"
+          },
+          {
+            "abundance": 3.540606826289961e-05,
+            "taxon": "VTX00140"
+          },
+          {
+            "abundance": 3.459393637483222e-05,
+            "taxon": "VTX00436"
+          },
+          {
+            "abundance": 3.446843146420638e-05,
+            "taxon": "VTX00380"
+          },
+          {
+            "abundance": 2.922405634398063e-05,
+            "taxon": "VTX00137"
+          },
+          {
+            "abundance": 2.753795364556888e-05,
+            "taxon": "VTX00397"
+          },
+          {
+            "abundance": 2.529543300880703e-05,
+            "taxon": "VTX00004"
+          },
+          {
+            "abundance": 2.5244506218548217e-05,
+            "taxon": "VTX00167"
+          },
+          {
+            "abundance": 2.4218086066674594e-05,
+            "taxon": "VTX00414"
+          },
+          {
+            "abundance": 2.3573367736955663e-05,
+            "taxon": "VTX00234"
+          },
+          {
+            "abundance": 1.8021891123477935e-05,
+            "taxon": "VTX00196"
+          },
+          {
+            "abundance": 1.5844527732244764e-05,
+            "taxon": "VTX00373"
+          },
+          {
+            "abundance": 1.0431318731245897e-05,
+            "taxon": "VTX00324"
+          },
+          {
+            "abundance": 1.0196160010163572e-05,
+            "taxon": "VTX00366"
+          },
+          {
+            "abundance": 9.199836201731911e-06,
+            "taxon": "VTX00061"
+          },
+          {
+            "abundance": 8.182082221943735e-06,
+            "taxon": "VTX00163"
+          },
+          {
+            "abundance": 6.751874115472074e-06,
+            "taxon": "VTX00084"
+          },
+          {
+            "abundance": 5.633628253772418e-06,
+            "taxon": "VTX00067"
+          },
+          {
+            "abundance": 4.765464271952792e-06,
+            "taxon": "VTX00028"
+          },
+          {
+            "abundance": 4.6510047856762905e-06,
+            "taxon": "VTX00323"
+          },
+          {
+            "abundance": 3.967195477944138e-06,
+            "taxon": "VTX00060"
+          },
+          {
+            "abundance": 3.749906020239742e-06,
+            "taxon": "VTX00223"
+          },
+          {
+            "abundance": 3.6796386472156758e-06,
+            "taxon": "VTX00411"
+          },
+          {
+            "abundance": 3.5925586818799555e-06,
+            "taxon": "VTX00356"
+          },
+          {
+            "abundance": 3.3720065012285344e-06,
+            "taxon": "VTX00188"
+          },
+          {
+            "abundance": 3.1364742683651023e-06,
+            "taxon": "VTX00020"
+          },
+          {
+            "abundance": 2.9849845789896275e-06,
+            "taxon": "VTX00153"
+          },
+          {
+            "abundance": 2.8395764260636767e-06,
+            "taxon": "VTX00047"
+          },
+          {
+            "abundance": 2.566113344199968e-06,
+            "taxon": "VTX00012"
+          },
+          {
+            "abundance": 2.3994586821213137e-06,
+            "taxon": "VTX00379"
+          },
+          {
+            "abundance": 2.052890675359974e-06,
+            "taxon": "VTX00410"
+          },
+          {
+            "abundance": 1.953837336528943e-06,
+            "taxon": "VTX00384"
+          },
+          {
+            "abundance": 1.8495638728387848e-06,
+            "taxon": "VTX00114"
+          },
+          {
+            "abundance": 1.5326610060386844e-06,
+            "taxon": "VTX00154"
+          },
+          {
+            "abundance": 1.4084070634431046e-06,
+            "taxon": "VTX00195"
+          },
+          {
+            "abundance": 1.3902656380554634e-06,
+            "taxon": "VTX00184"
+          },
+          {
+            "abundance": 1.2054742998906636e-06,
+            "taxon": "VTX00306"
+          },
+          {
+            "abundance": 6.512791121763143e-07,
+            "taxon": "VTX00204"
+          },
+          {
+            "abundance": 6.512791121763143e-07,
+            "taxon": "VTX00359"
+          },
+          {
+            "abundance": 6.405977545767507e-07,
+            "taxon": "VTX00111"
+          },
+          {
+            "abundance": 6.165212909462615e-07,
+            "taxon": "VTX00172"
+          },
+          {
+            "abundance": 5.362608887773465e-07,
+            "taxon": "VTX00210"
+          },
+          {
+            "abundance": 5.227457113941837e-07,
+            "taxon": "VTX00255"
+          }
+        ],
+        "top10": [
+          {
+            "abundance": 0.32649169967569835,
+            "taxon": "VTX00166"
+          },
+          {
+            "abundance": 0.13940891926802157,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.06304582267327595,
+            "taxon": "VTX00124"
+          },
+          {
+            "abundance": 0.061856408943236574,
+            "taxon": "VTX00080"
+          },
+          {
+            "abundance": 0.04080731518863728,
+            "taxon": "VTX00224"
+          },
+          {
+            "abundance": 0.03582319821068478,
+            "taxon": "VTX00310"
+          },
+          {
+            "abundance": 0.033220008437175756,
+            "taxon": "VTX00291"
+          },
+          {
+            "abundance": 0.032476582444677014,
+            "taxon": "VTX00308"
+          },
+          {
+            "abundance": 0.0273651912916293,
+            "taxon": "VTX00222"
+          },
+          {
+            "abundance": 0.025281737314996954,
+            "taxon": "VTX00219"
+          }
+        ]
+      }
+    },
+    "root_endosphere": {
+      "class": {
+        "others": 0,
+        "sample_count": 34,
+        "taxa": [
+          {
+            "abundance": 0.9520783750269947,
+            "taxon": "Glomeromycetes"
+          },
+          {
+            "abundance": 0.04509603785282334,
+            "taxon": "Paraglomeromycetes"
+          },
+          {
+            "abundance": 0.0027206535247925458,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.00010493359537573848,
+            "taxon": "Archaeosporomycetes"
+          }
+        ],
+        "top10": [
+          {
+            "abundance": 0.9520783750269947,
+            "taxon": "Glomeromycetes"
+          },
+          {
+            "abundance": 0.04509603785282334,
+            "taxon": "Paraglomeromycetes"
+          },
+          {
+            "abundance": 0.0027206535247925458,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.00010493359537573848,
+            "taxon": "Archaeosporomycetes"
+          }
+        ]
+      },
+      "family": {
+        "others": 0,
+        "sample_count": 34,
+        "taxa": [
+          {
+            "abundance": 0.92122815764443,
+            "taxon": "Glomeraceae"
+          },
+          {
+            "abundance": 0.04509603785282334,
+            "taxon": "Paraglomeraceae"
+          },
+          {
+            "abundance": 0.024094502901079465,
+            "taxon": "Acaulosporaceae"
+          },
+          {
+            "abundance": 0.003942568659646255,
+            "taxon": "Claroideoglomeraceae"
+          },
+          {
+            "abundance": 0.00338821620295148,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.001963238655996218,
+            "taxon": "Gigasporaceae"
+          },
+          {
+            "abundance": 0.00022650520251273827,
+            "taxon": "Diversisporaceae"
+          },
+          {
+            "abundance": 6.077288055394368e-05,
+            "taxon": "Archaeosporaceae"
+          }
+        ],
+        "top10": [
+          {
+            "abundance": 0.92122815764443,
+            "taxon": "Glomeraceae"
+          },
+          {
+            "abundance": 0.04509603785282334,
+            "taxon": "Paraglomeraceae"
+          },
+          {
+            "abundance": 0.024094502901079465,
+            "taxon": "Acaulosporaceae"
+          },
+          {
+            "abundance": 0.003942568659646255,
+            "taxon": "Claroideoglomeraceae"
+          },
+          {
+            "abundance": 0.00338821620295148,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.001963238655996218,
+            "taxon": "Gigasporaceae"
+          },
+          {
+            "abundance": 0.00022650520251273827,
+            "taxon": "Diversisporaceae"
+          },
+          {
+            "abundance": 6.077288055394368e-05,
+            "taxon": "Archaeosporaceae"
+          }
+        ]
+      },
+      "genus": {
+        "others": 0,
+        "sample_count": 34,
+        "taxa": [
+          {
+            "abundance": 0.92122815764443,
+            "taxon": "Glomus"
+          },
+          {
+            "abundance": 0.04509603785282334,
+            "taxon": "Paraglomus"
+          },
+          {
+            "abundance": 0.024094502901079465,
+            "taxon": "Acaulospora"
+          },
+          {
+            "abundance": 0.003942568659646255,
+            "taxon": "Claroideoglomus"
+          },
+          {
+            "abundance": 0.003502464152364375,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.0016830242535157123,
+            "taxon": "Gigaspora"
+          },
+          {
+            "abundance": 0.00022650520251273827,
+            "taxon": "Diversispora"
+          },
+          {
+            "abundance": 0.00016596645306761048,
+            "taxon": "Scutellospora"
+          },
+          {
+            "abundance": 6.077288055394368e-05,
+            "taxon": "Archaeospora"
+          }
+        ],
+        "top10": [
+          {
+            "abundance": 0.92122815764443,
+            "taxon": "Glomus"
+          },
+          {
+            "abundance": 0.04509603785282334,
+            "taxon": "Paraglomus"
+          },
+          {
+            "abundance": 0.024094502901079465,
+            "taxon": "Acaulospora"
+          },
+          {
+            "abundance": 0.003942568659646255,
+            "taxon": "Claroideoglomus"
+          },
+          {
+            "abundance": 0.003502464152364375,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.0016830242535157123,
+            "taxon": "Gigaspora"
+          },
+          {
+            "abundance": 0.00022650520251273827,
+            "taxon": "Diversispora"
+          },
+          {
+            "abundance": 0.00016596645306761048,
+            "taxon": "Scutellospora"
+          },
+          {
+            "abundance": 6.077288055394368e-05,
+            "taxon": "Archaeospora"
+          }
+        ]
+      },
+      "order": {
+        "others": 0,
+        "sample_count": 34,
+        "taxa": [
+          {
+            "abundance": 0.9255874325241433,
+            "taxon": "Glomerales"
+          },
+          {
+            "abundance": 0.04509603785282334,
+            "taxon": "Paraglomerales"
+          },
+          {
+            "abundance": 0.02628424675958843,
+            "taxon": "Diversisporales"
+          },
+          {
+            "abundance": 0.0029273492680606623,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.00010493359537573848,
+            "taxon": "Archaeosporales"
+          }
+        ],
+        "top10": [
+          {
+            "abundance": 0.9255874325241433,
+            "taxon": "Glomerales"
+          },
+          {
+            "abundance": 0.04509603785282334,
+            "taxon": "Paraglomerales"
+          },
+          {
+            "abundance": 0.02628424675958843,
+            "taxon": "Diversisporales"
+          },
+          {
+            "abundance": 0.0029273492680606623,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.00010493359537573848,
+            "taxon": "Archaeosporales"
+          }
+        ]
+      },
+      "phylum": {
+        "others": 0,
+        "sample_count": 34,
+        "taxa": [
+          {
+            "abundance": 0.9999999999999761,
+            "taxon": "Mucoromycota"
+          }
+        ],
+        "top10": [
+          {
+            "abundance": 0.9999999999999761,
+            "taxon": "Mucoromycota"
+          }
+        ]
+      },
+      "species": {
+        "others": 0.2142231165519645,
+        "sample_count": 34,
+        "taxa": [
+          {
+            "abundance": 0.32649169967569835,
+            "taxon": "VTX00166"
+          },
+          {
+            "abundance": 0.13940891926802157,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.06304582267327595,
+            "taxon": "VTX00124"
+          },
+          {
+            "abundance": 0.061856408943236574,
+            "taxon": "VTX00080"
+          },
+          {
+            "abundance": 0.04080731518863728,
+            "taxon": "VTX00224"
+          },
+          {
+            "abundance": 0.03582319821068478,
+            "taxon": "VTX00310"
+          },
+          {
+            "abundance": 0.033220008437175756,
+            "taxon": "VTX00291"
+          },
+          {
+            "abundance": 0.032476582444677014,
+            "taxon": "VTX00308"
+          },
+          {
+            "abundance": 0.0273651912916293,
+            "taxon": "VTX00222"
+          },
+          {
+            "abundance": 0.025281737314996954,
+            "taxon": "VTX00219"
+          },
+          {
+            "abundance": 0.022272814354445586,
+            "taxon": "VTX00024"
+          },
+          {
+            "abundance": 0.022160326236912595,
+            "taxon": "VTX00383"
+          },
+          {
+            "abundance": 0.021892141335489095,
+            "taxon": "VTX00126"
+          },
+          {
+            "abundance": 0.02153562257556674,
+            "taxon": "VTX00135"
+          },
+          {
+            "abundance": 0.019044181932796927,
+            "taxon": "VTX00122"
+          },
+          {
+            "abundance": 0.012298371677183957,
+            "taxon": "VTX00342"
+          },
+          {
+            "abundance": 0.01073821970466133,
+            "taxon": "VTX00096"
+          },
+          {
+            "abundance": 0.00974053059686764,
+            "taxon": "VTX00259"
+          },
+          {
+            "abundance": 0.009208546478971463,
+            "taxon": "VTX00270"
+          },
+          {
+            "abundance": 0.008291513666885754,
+            "taxon": "VTX00113"
+          },
+          {
+            "abundance": 0.007305835279618339,
+            "taxon": "VTX00125"
+          },
+          {
+            "abundance": 0.007054361403427987,
+            "taxon": "VTX00069"
+          },
+          {
+            "abundance": 0.0069508641681939745,
+            "taxon": "VTX00092"
+          },
+          {
+            "abundance": 0.003501079360538003,
+            "taxon": "VTX00214"
+          },
+          {
+            "abundance": 0.002903330909543759,
+            "taxon": "VTX00064"
+          },
+          {
+            "abundance": 0.002872586446907237,
+            "taxon": "VTX00247"
+          },
+          {
+            "abundance": 0.0026583957835199508,
+            "taxon": "VTX00253"
+          },
+          {
+            "abundance": 0.0022546105259635177,
+            "taxon": "VTX00348"
+          },
+          {
+            "abundance": 0.0021224906906447006,
+            "taxon": "VTX00057"
+          },
+          {
+            "abundance": 0.0020778316142875115,
+            "taxon": "VTX00074"
+          },
+          {
+            "abundance": 0.0016830242535157123,
+            "taxon": "VTX00039"
+          },
+          {
+            "abundance": 0.0015196887147743855,
+            "taxon": "VTX00159"
+          },
+          {
+            "abundance": 0.0014968392255963238,
+            "taxon": "VTX00083"
+          },
+          {
+            "abundance": 0.0014106542115875508,
+            "taxon": "VTX00186"
+          },
+          {
+            "abundance": 0.0012322929892922847,
+            "taxon": "VTX00115"
+          },
+          {
+            "abundance": 0.0009631631026186906,
+            "taxon": "VTX00326"
+          },
+          {
+            "abundance": 0.0009002575979942636,
+            "taxon": "VTX00076"
+          },
+          {
+            "abundance": 0.0008695947728775504,
+            "taxon": "VTX00026"
+          },
+          {
+            "abundance": 0.0005717018986594908,
+            "taxon": "VTX00281"
+          },
+          {
+            "abundance": 0.0005595538095067689,
+            "taxon": "VTX00370"
+          },
+          {
+            "abundance": 0.00047925321939634,
+            "taxon": "VTX00093"
+          },
+          {
+            "abundance": 0.00043058493491480185,
+            "taxon": "VTX00369"
+          },
+          {
+            "abundance": 0.0004033096054585864,
+            "taxon": "VTX00072"
+          },
+          {
+            "abundance": 0.00036327901482596445,
+            "taxon": "VTX00056"
+          },
+          {
+            "abundance": 0.0002944482702544947,
+            "taxon": "VTX00213"
+          },
+          {
+            "abundance": 0.00028046326387689446,
+            "taxon": "VTX00230"
+          },
+          {
+            "abundance": 0.0002697105609819193,
+            "taxon": "VTX00082"
+          },
+          {
+            "abundance": 0.00026913201449977844,
+            "taxon": "VTX00155"
+          },
+          {
+            "abundance": 0.0002431507463636525,
+            "taxon": "VTX00344"
+          },
+          {
+            "abundance": 0.0002102348230099216,
+            "taxon": "VTX00358"
+          },
+          {
+            "abundance": 0.00020724011144042267,
+            "taxon": "VTX00156"
+          },
+          {
+            "abundance": 0.00019697604529010415,
+            "taxon": "VTX00130"
+          },
+          {
+            "abundance": 0.00019487585766023833,
+            "taxon": "VTX00349"
+          },
+          {
+            "abundance": 0.0001728757164962779,
+            "taxon": "VTX00279"
+          },
+          {
+            "abundance": 0.00016139096714162338,
+            "taxon": "VTX00199"
+          },
+          {
+            "abundance": 0.0001570103188162325,
+            "taxon": "VTX00193"
+          },
+          {
+            "abundance": 0.00014701279539587497,
+            "taxon": "VTX00212"
+          },
+          {
+            "abundance": 0.00012301051049407478,
+            "taxon": "VTX00295"
+          },
+          {
+            "abundance": 0.00011982544252898841,
+            "taxon": "VTX00209"
+          },
+          {
+            "abundance": 0.0001140645790886205,
+            "taxon": "VTX00352"
+          },
+          {
+            "abundance": 0.00010239819362597443,
+            "taxon": "VTX00202"
+          },
+          {
+            "abundance": 9.423740319238047e-05,
+            "taxon": "VTX00030"
+          },
+          {
+            "abundance": 8.828257051248271e-05,
+            "taxon": "VTX00322"
+          },
+          {
+            "abundance": 8.758985777961956e-05,
+            "taxon": "VTX00049"
+          },
+          {
+            "abundance": 8.73939447782407e-05,
+            "taxon": "VTX00021"
+          },
+          {
+            "abundance": 8.147582226100301e-05,
+            "taxon": "VTX00304"
+          },
+          {
+            "abundance": 6.173851978291822e-05,
+            "taxon": "VTX00225"
+          },
+          {
+            "abundance": 6.0468950580779304e-05,
+            "taxon": "VTX00445"
+          },
+          {
+            "abundance": 5.8059173958668455e-05,
+            "taxon": "VTX00334"
+          },
+          {
+            "abundance": 4.7799880125963145e-05,
+            "taxon": "VTX00013"
+          },
+          {
+            "abundance": 4.489731245511659e-05,
+            "taxon": "VTX00393"
+          },
+          {
+            "abundance": 4.141535434322143e-05,
+            "taxon": "VTX00246"
+          },
+          {
+            "abundance": 3.854612882361163e-05,
+            "taxon": "VTX00371"
+          },
+          {
+            "abundance": 3.540606826289961e-05,
+            "taxon": "VTX00140"
+          },
+          {
+            "abundance": 3.459393637483222e-05,
+            "taxon": "VTX00436"
+          },
+          {
+            "abundance": 3.446843146420638e-05,
+            "taxon": "VTX00380"
+          },
+          {
+            "abundance": 2.922405634398063e-05,
+            "taxon": "VTX00137"
+          },
+          {
+            "abundance": 2.753795364556888e-05,
+            "taxon": "VTX00397"
+          },
+          {
+            "abundance": 2.529543300880703e-05,
+            "taxon": "VTX00004"
+          },
+          {
+            "abundance": 2.5244506218548217e-05,
+            "taxon": "VTX00167"
+          },
+          {
+            "abundance": 2.4218086066674594e-05,
+            "taxon": "VTX00414"
+          },
+          {
+            "abundance": 2.3573367736955663e-05,
+            "taxon": "VTX00234"
+          },
+          {
+            "abundance": 1.8021891123477935e-05,
+            "taxon": "VTX00196"
+          },
+          {
+            "abundance": 1.5844527732244764e-05,
+            "taxon": "VTX00373"
+          },
+          {
+            "abundance": 1.0431318731245897e-05,
+            "taxon": "VTX00324"
+          },
+          {
+            "abundance": 1.0196160010163572e-05,
+            "taxon": "VTX00366"
+          },
+          {
+            "abundance": 9.199836201731911e-06,
+            "taxon": "VTX00061"
+          },
+          {
+            "abundance": 8.182082221943735e-06,
+            "taxon": "VTX00163"
+          },
+          {
+            "abundance": 6.751874115472074e-06,
+            "taxon": "VTX00084"
+          },
+          {
+            "abundance": 5.633628253772418e-06,
+            "taxon": "VTX00067"
+          },
+          {
+            "abundance": 4.765464271952792e-06,
+            "taxon": "VTX00028"
+          },
+          {
+            "abundance": 4.6510047856762905e-06,
+            "taxon": "VTX00323"
+          },
+          {
+            "abundance": 3.967195477944138e-06,
+            "taxon": "VTX00060"
+          },
+          {
+            "abundance": 3.749906020239742e-06,
+            "taxon": "VTX00223"
+          },
+          {
+            "abundance": 3.6796386472156758e-06,
+            "taxon": "VTX00411"
+          },
+          {
+            "abundance": 3.5925586818799555e-06,
+            "taxon": "VTX00356"
+          },
+          {
+            "abundance": 3.3720065012285344e-06,
+            "taxon": "VTX00188"
+          },
+          {
+            "abundance": 3.1364742683651023e-06,
+            "taxon": "VTX00020"
+          },
+          {
+            "abundance": 2.9849845789896275e-06,
+            "taxon": "VTX00153"
+          },
+          {
+            "abundance": 2.8395764260636767e-06,
+            "taxon": "VTX00047"
+          },
+          {
+            "abundance": 2.566113344199968e-06,
+            "taxon": "VTX00012"
+          },
+          {
+            "abundance": 2.3994586821213137e-06,
+            "taxon": "VTX00379"
+          },
+          {
+            "abundance": 2.052890675359974e-06,
+            "taxon": "VTX00410"
+          },
+          {
+            "abundance": 1.953837336528943e-06,
+            "taxon": "VTX00384"
+          },
+          {
+            "abundance": 1.8495638728387848e-06,
+            "taxon": "VTX00114"
+          },
+          {
+            "abundance": 1.5326610060386844e-06,
+            "taxon": "VTX00154"
+          },
+          {
+            "abundance": 1.4084070634431046e-06,
+            "taxon": "VTX00195"
+          },
+          {
+            "abundance": 1.3902656380554634e-06,
+            "taxon": "VTX00184"
+          },
+          {
+            "abundance": 1.2054742998906636e-06,
+            "taxon": "VTX00306"
+          },
+          {
+            "abundance": 6.512791121763143e-07,
+            "taxon": "VTX00204"
+          },
+          {
+            "abundance": 6.512791121763143e-07,
+            "taxon": "VTX00359"
+          },
+          {
+            "abundance": 6.405977545767507e-07,
+            "taxon": "VTX00111"
+          },
+          {
+            "abundance": 6.165212909462615e-07,
+            "taxon": "VTX00172"
+          },
+          {
+            "abundance": 5.362608887773465e-07,
+            "taxon": "VTX00210"
+          },
+          {
+            "abundance": 5.227457113941837e-07,
+            "taxon": "VTX00255"
+          }
+        ],
+        "top10": [
+          {
+            "abundance": 0.32649169967569835,
+            "taxon": "VTX00166"
+          },
+          {
+            "abundance": 0.13940891926802157,
+            "taxon": "Unassigned"
+          },
+          {
+            "abundance": 0.06304582267327595,
+            "taxon": "VTX00124"
+          },
+          {
+            "abundance": 0.061856408943236574,
+            "taxon": "VTX00080"
+          },
+          {
+            "abundance": 0.04080731518863728,
+            "taxon": "VTX00224"
+          },
+          {
+            "abundance": 0.03582319821068478,
+            "taxon": "VTX00310"
+          },
+          {
+            "abundance": 0.033220008437175756,
+            "taxon": "VTX00291"
+          },
+          {
+            "abundance": 0.032476582444677014,
+            "taxon": "VTX00308"
+          },
+          {
+            "abundance": 0.0273651912916293,
+            "taxon": "VTX00222"
+          },
+          {
+            "abundance": 0.025281737314996954,
+            "taxon": "VTX00219"
+          }
+        ]
+      }
+    }
+  },
+  "species_id": "SP006"
+}

@@ -1,0 +1,178 @@
+{
+  "species": [
+    {
+      "chinese_name": "银缕梅",
+      "cover_image": "assets/public/parrotia_subaequalis_kew_2024_417.jpg",
+      "description": "银缕梅（Parrotia subaequalis）为金缕梅科珍稀植物，是我国国家一级重点保护野生植物，主要分布于安徽、江苏和浙江等地。其天然分布范围较窄，具有较高的保护和研究价值。",
+      "distribution": "安徽、江苏、浙江",
+      "family": "金缕梅科（Hamamelidaceae）",
+      "genus": "波斯铁木属（Parrotia）",
+      "habitat": "山地林中",
+      "individual_count": 58,
+      "iucn_status": "暂无可核实的 IUCN 全球评估",
+      "otu_count": 6324,
+      "protection_level": "国家一级保护",
+      "sample_count": 180,
+      "scientific_name": "Parrotia subaequalis",
+      "species_id": "SP001",
+      "status": "Available",
+      "iucn": {
+        "code": null,
+        "english": null,
+        "chinese": null,
+        "assessment_date": null,
+        "source_url": null
+      }
+    },
+    {
+      "chinese_name": "云南金钱槭",
+      "cover_image": "assets/images/dipteronia_dyeriana_user.png",
+      "description": "云南金钱槭（Dipteronia dyeriana）是无患子科金钱槭属乔木，为国家二级重点保护野生植物。",
+      "distribution": "贵州、云南",
+      "family": "无患子科（Sapindaceae）",
+      "genus": "金钱槭属（Dipteronia）",
+      "habitat": "疏林中",
+      "individual_count": 39,
+      "iucn_status": "EN（濒危，Endangered）",
+      "otu_count": 21772,
+      "protection_level": "国家二级保护",
+      "sample_count": 268,
+      "scientific_name": "Dipteronia dyeriana",
+      "species_id": "SP002",
+      "status": "Available",
+      "iucn": {
+        "code": "EN",
+        "english": "Endangered",
+        "chinese": "濒危",
+        "assessment_date": null,
+        "source_url": "https://www.iucnredlist.org/species/32340/2815531"
+      }
+    },
+    {
+      "chinese_name": "巧家五针松",
+      "cover_image": "assets/images/pinus_squamata_user.png",
+      "description": "巧家五针松（Pinus squamata）又称五针白皮松，是松科松属常绿乔木。针叶通常 5 针一束，长约 9–17 厘米；老树树皮暗褐色并呈不规则薄片剥落，球果于翌年 9–10 月成熟。该种为巧家县特有的极小种群野生植物，列为国家一级重点保护野生植物和 IUCN 极危（CR）物种。",
+      "distribution": "中国云南省昭通市巧家县特有，天然分布范围极狭窄",
+      "family": "松科（Pinaceae）",
+      "genus": "松属（Pinus）",
+      "habitat": "海拔约 2000–2350 米的湿润山地林地，常与云南松混生",
+      "individual_count": 30,
+      "iucn_status": "CR（极危，Critically Endangered）",
+      "otu_count": 3317,
+      "protection_level": "国家一级保护",
+      "sample_count": 183,
+      "scientific_name": "Pinus squamata",
+      "species_id": "SP003",
+      "status": "Available",
+      "iucn": {
+        "code": "CR",
+        "english": "Critically Endangered",
+        "chinese": "极危",
+        "assessment_date": null,
+        "source_url": "https://www.iucnredlist.org/species/38283/2868298"
+      }
+    },
+    {
+      "chinese_name": "普陀鹅耳枥",
+      "cover_image": "assets/images/carpinus_putoensis_user.png",
+      "description": "普陀鹅耳枥（Carpinus putoensis）是桦木科鹅耳枥属乔木，为中国特有种，分布于浙江舟山群岛。叶椭圆形或宽椭圆形，叶缘具不规则重锯齿；果序具苞片，小坚果具有纵肋。依据 2021 年《国家重点保护野生植物名录》，该种为国家一级重点保护野生植物；IUCN 2014 年评估为极危（CR）。",
+      "distribution": "中国浙江舟山群岛",
+      "family": "桦木科（Betulaceae）",
+      "genus": "鹅耳枥属（Carpinus）",
+      "habitat": "亚热带阔叶林及山坡林中",
+      "individual_count": 20,
+      "iucn_status": "CR（极危，Critically Endangered）",
+      "otu_count": 854,
+      "protection_level": "国家一级保护",
+      "sample_count": 59,
+      "scientific_name": "Carpinus putoensis",
+      "species_id": "SP004",
+      "status": "Available",
+      "iucn": {
+        "code": "CR",
+        "english": "Critically Endangered",
+        "chinese": "极危",
+        "assessment_date": null,
+        "source_url": "https://www.iucnredlist.org/species/32303/2813038"
+      }
+    },
+    {
+      "chinese_name": "全缘冬青",
+      "cover_image": "assets/images/ilex_integra_user.png",
+      "description": "全缘冬青（Ilex integra Thunb.）是冬青科冬青属常绿小乔木。叶厚革质，倒卵形或倒卵状椭圆形，叶缘全缘；果实成熟时为红色。分布于中国浙江普陀、台湾兰屿以及日本、朝鲜半岛等地，常生于海岸附近山地。依据《浙江省重点保护野生植物名录》（浙政发〔2025〕4号），该种为浙江省重点保护野生植物。",
+      "distribution": "中国浙江普陀、台湾兰屿；日本、朝鲜半岛",
+      "family": "冬青科（Aquifoliaceae）",
+      "genus": "冬青属（Ilex）",
+      "habitat": "海岸附近山地",
+      "individual_count": 9,
+      "iucn_status": "暂无可核实的 IUCN 全球评估",
+      "otu_count": 5533,
+      "protection_level": "浙江省重点保护",
+      "sample_count": 100,
+      "scientific_name": "Ilex integra Thunb.",
+      "species_id": "SP005",
+      "status": "Available",
+      "iucn": {
+        "code": null,
+        "english": null,
+        "chinese": null,
+        "assessment_date": null,
+        "source_url": null
+      }
+    },
+    {
+      "chinese_name": "天竺桂",
+      "cover_image": "assets/images/cinnamomum_japonicum_user.png",
+      "description": "天竺桂（Cinnamomum japonicum Siebold ex Nakai）是樟科樟属常绿乔木，又称普陀樟。枝条具香气，叶革质，卵状长圆形至长圆状披针形，叶缘全缘，具离基三出脉。分布于中国东部及台湾、日本和朝鲜半岛，生于低山丘陵及海岸附近的常绿阔叶林。依据2021年《国家重点保护野生植物名录》，天竺桂为国家二级重点保护植物。分类名称在不同资料中处理不同：Flora of China采用天竺桂名；Kew以C. chekiangense为接受名，并将C. japonicum Siebold ex Nakai和普陀樟相关变种名列为异名。",
+      "distribution": "中国安徽、福建、江苏、江西、台湾、浙江；日本和朝鲜半岛",
+      "family": "樟科（Lauraceae）",
+      "genus": "樟属（Cinnamomum）",
+      "habitat": "低山丘陵和海岸附近的常绿阔叶林",
+      "individual_count": 7,
+      "iucn_status": "LC（无危，Least Concern）",
+      "otu_count": 17772,
+      "protection_level": "国家二级保护",
+      "sample_count": 34,
+      "scientific_name": "Cinnamomum japonicum Siebold ex Nakai",
+      "species_id": "SP006",
+      "status": "Available",
+      "iucn": {
+        "code": "LC",
+        "english": "Least Concern",
+        "chinese": "无危",
+        "assessment_date": "2019-09-23",
+        "source_url": "https://www.iucnredlist.org/species/32390/138500710"
+      }
+    },
+    {
+      "chinese_name": "舟山新木姜子",
+      "cover_image": "assets/images/neolitsea_sericea_user.png",
+      "description": "舟山新木姜子（Neolitsea sericea (Blume) Koidz.）是樟科新木姜子属乔木。嫩枝密被金黄色丝状柔毛；叶互生，椭圆形至披针状椭圆形，革质，幼叶具金黄色绢毛，具离基三出脉；果近球形。分布于中国浙江舟山、上海崇明及台湾，也见于日本和朝鲜半岛，生于山坡林中。依据2021年《国家重点保护野生植物名录》，该种为国家二级重点保护野生植物。",
+      "distribution": "中国浙江舟山、上海崇明及台湾；日本、朝鲜半岛",
+      "family": "樟科（Lauraceae）",
+      "genus": "新木姜子属（Neolitsea）",
+      "habitat": "山坡林中",
+      "individual_count": 10,
+      "iucn_status": "LC（无危，Least Concern）",
+      "otu_count": 17772,
+      "protection_level": "国家二级保护",
+      "sample_count": 22,
+      "scientific_name": "Neolitsea sericea (Blume) Koidz.",
+      "species_id": "SP007",
+      "status": "Available",
+      "iucn": {
+        "code": "LC",
+        "english": "Least Concern",
+        "chinese": "无危",
+        "assessment_date": null,
+        "source_url": "https://www.iucnredlist.org/species/170334912/170337236"
+      }
+    }
+  ],
+  "totals": {
+    "demo_otu_count": 0,
+    "individual_count": 173,
+    "otu_count": 73344,
+    "sample_count": 846
+  }
+}
