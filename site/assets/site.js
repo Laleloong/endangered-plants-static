@@ -23,9 +23,12 @@ async function listing() {
   try {
     const data = await load('./data/species.json');
     if (!Array.isArray(data.species)) throw new Error('物种数据格式无效');
-    const cards = data.species.map(card);
+    const speciesOrder = ['SP007','SP006','SP005','SP004','SP001','SP002','SP003'];
+    const orderedSpecies = speciesOrder.map(id => data.species.find(s => s.species_id === id));
+    if (orderedSpecies.some(s => !s)) throw new Error('物种库排序数据不完整');
+    const cards = orderedSpecies.map(card);
     if (page === 'home') {
-      const homeIds = ['SP001','SP002','SP003','SP004'];
+      const homeIds = ['SP007','SP006','SP005','SP004'];
       const homeSpecies = homeIds.map(id => data.species.find(s => s.species_id === id));
       if (homeSpecies.some(s => !s)) throw new Error('首页代表物种数据不完整');
       main.innerHTML = `<header class="home-header"><div class="home-kicker">濒危植物 · 微生物资源</div><h1>濒危植物微生物资源数据库</h1><p>Endangered Plant Microbiome Database</p></header>
